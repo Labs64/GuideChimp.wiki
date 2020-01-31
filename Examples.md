@@ -1,3 +1,4 @@
+## Basic Usage (JavaScript)
 ```
 <script>
     var tour = [
@@ -46,3 +47,6 @@
     }
 </style>
 ```
+
+## Basic Usage (HTML)
+TODO
