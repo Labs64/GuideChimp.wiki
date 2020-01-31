@@ -10,7 +10,6 @@
                     title: 'See more',
                     class: 'NL_button button_main NL_dark_btn NL_wide_btn',
                     onClick: function () {
-                        console.log('button click');
                         window.location.href = 'http://nlic.io/nlTNB';
                     }
                 }
@@ -36,13 +35,13 @@
 
     setTimeout(function () {
         guideChimp.start();
-    }, 500);
+    }, 1000);
 
 </script>
 
 <style>
     .gc-tooltip {
-        min-width: 600px;
+        min-width: 400px;
         max-width: 750px;
     }
 </style>
