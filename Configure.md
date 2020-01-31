@@ -8,5 +8,9 @@
 * **interaction**: todo (default true)
 * **padding**: 10)
 
-## Options
-* 
+## Attributes
+* **data-guidechimp-step**: todo
+* **data-guidechimp-title**: todo
+* **data-guidechimp-description**: todo
+* **data-guidechimp-position**: todo
+* **data-guidechimp-interaction**: todo
