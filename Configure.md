@@ -6,7 +6,7 @@
 * **showPagination**: todo (default true)
 * **showProgressbar**: todo (default true)
 * **interaction**: todo (default true)
-* **padding**: 10)
+* **padding**: todo (default 10)
 
 ## Attributes
 * **data-guidechimp-step**: todo
