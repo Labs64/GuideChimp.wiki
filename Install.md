@@ -9,7 +9,7 @@ In order to use GuideChimp, you must include the compiled and minified JavaScrip
 ## 2) Installing with Node.js / npm
 
 GuideChimp is available on [npmjs](https://www.npmjs.com/package/guidechimp). Add the following to your `package.json` file and then run `npm install`:
-```
+```json
 "dependencies": {
     "guidechimp": "x.y.z"
 }
@@ -17,7 +17,7 @@ GuideChimp is available on [npmjs](https://www.npmjs.com/package/guidechimp). Ad
 
 or execute following command in your Node.js environment:
 
-```
+```bash
 $ npm install guidechimp
 ```
 
@@ -27,6 +27,6 @@ $ npm install guidechimp
 We strongly recommend that you use either a CDN or a package manager like npm. This will make it easier for you to deploy your project in different environments, and easily update GuideChimp when new versions are released. Nonetheless, if you prefer to integrate GuideChimp into your project manually, you can [download the release of your choice](https://github.com/Labs64/guidechimp/releases) from GitHub and copy the files from the `dist` directory into your project.
 
 Include the compiled files in your page:
-```
+```html
 <script src="path/guidechimp.min.js"></script>
 <link rel="stylesheet" href="path/guidechimp.min.css">
