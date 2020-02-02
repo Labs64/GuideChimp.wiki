@@ -1,12 +1,11 @@
 ## Options
-* **position**: todo (default 'top')
-* **useKeyboard**: todo (default true)
-* **exitEscape**: todo (default true)
-* **exitOverlay**: todo (default true)
-* **showPagination**: todo (default true)
-* **showProgressbar**: todo (default true)
-* **interaction**: todo (default true)
-* **padding**: todo (default 10)
+* **position**: Define position for the tour steps (top, bottom, right or left) (default 'top')
+* **useKeyboard**: Allow keyboard navigation between the steps (default true)
+* **exitEscape**: Stop tour on escape click (default true)
+* **exitOverlay**: Stop tour on overlay click (default true)
+* **showPagination**: Show pagination (default true)
+* **showProgressbar**: Show progress bar (default true)
+* **interaction**: Interact with the highlighted components (default true)
 
 ## Attributes
 * **data-guidechimp-step**: todo
