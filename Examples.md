@@ -1,5 +1,5 @@
 ## Basic Usage (JavaScript)
-```
+```javascript
 <script>
     var tour = [
         {
@@ -49,7 +49,7 @@
 ```
 
 ## Basic Usage (HTML)
-```
+```javascript
 const guideChimp = new GuideChimp();
 guideChimp.start();
 ```
