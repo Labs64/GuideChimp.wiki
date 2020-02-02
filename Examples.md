@@ -13,7 +13,7 @@ guideChimp.start();
 ```
 
 ## Basic Usage (JavaScript)
-```javascript
+```html
 <script>
     var tour = [
         {
