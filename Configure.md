@@ -13,6 +13,8 @@ var guideChimp = new GuideChimp({options});
 * `showProgressbar`: Show progress bar (default true)
 * `interaction`: Interact with the highlighted components (default true)
 
+HTML element attributes can be used to add tour steps definition directly in the HTML source code.
+
 ## Attributes
 * `data-guidechimp-step`: Tour step number (int)
 * `data-guidechimp-title`: Tour step title
