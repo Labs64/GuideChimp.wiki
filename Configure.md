@@ -25,4 +25,6 @@ HTML element attributes can be used to add tour steps definition directly in the
 * `data-guidechimp-interaction`: Interact with the highlighted components
 
 ## Methods
-TODO
+
+* `guideChimp.start()`: Start the tour
+* _TODO_
