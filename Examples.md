@@ -1,3 +1,17 @@
+## Basic Usage (HTML)
+```javascript
+const guideChimp = new GuideChimp();
+guideChimp.start();
+```
+
+```html
+<div data-guidechimp="tour-one"
+     data-guidechimp-step="1"
+     data-guidechimp-title="Title: Step 1"
+     data-guidechimp-description="Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
+</div>
+```
+
 ## Basic Usage (JavaScript)
 ```javascript
 <script>
@@ -46,18 +60,4 @@
         max-width: 750px;
     }
 </style>
-```
-
-## Basic Usage (HTML)
-```javascript
-const guideChimp = new GuideChimp();
-guideChimp.start();
-```
-
-```html
-<div data-guidechimp="tour-one"
-     data-guidechimp-step="1"
-     data-guidechimp-title="Title: Step 1"
-     data-guidechimp-description="Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
-</div>
 ```
