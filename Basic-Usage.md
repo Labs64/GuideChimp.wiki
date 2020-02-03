@@ -12,7 +12,7 @@ guideChimp.start();
 </div>
 ```
 
-Try It here - https://codepen.io/netlicensing/full/QWwXRoQ
+Try It here - _TODO_
 
 ## Basic Usage (JavaScript)
 ```html
