@@ -42,8 +42,8 @@ Example:
 <div class="mytour-element"
      guidechimp-mytour
      guidechimp-mytour-step="1"
-     guidechimp-mytour-title="Some step title"
-     guidechimp-mytour-description="Some step description"
+     guidechimp-mytour-title="Step title"
+     guidechimp-mytour-description="Step description"
      guidechimp-mytour-position="top"
      guidechimp-mytour-interaction="false">
      YOUR-CONTENT-HERE
