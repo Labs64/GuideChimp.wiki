@@ -52,16 +52,9 @@ Try It here - _TODO_
 
     setTimeout(function () {
         guideChimp.start();
-    }, 1000);
+    }, 500);
 
 </script>
-
-<style>
-    .gc-tooltip {
-        min-width: 400px;
-        max-width: 750px;
-    }
-</style>
 ```
 
 Try It here - https://codepen.io/netlicensing/full/QWwXRoQ
