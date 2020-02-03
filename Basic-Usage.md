@@ -5,14 +5,14 @@ guideChimp.start();
 ```
 
 ```html
-<div data-guidechimp="tour-one"
-     data-guidechimp-step="1"
-     data-guidechimp-title="Title: Step 1"
-     data-guidechimp-description="Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
+<div guidechimp="tour-one"
+     guidechimp-step="1"
+     guidechimp-title="Title: Step 1"
+     guidechimp-description="Description: Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
 </div>
 ```
 
-Try It here - _TODO_
+See in action - _TODO_
 
 ## Basic Usage (JavaScript)
 ```html
@@ -57,4 +57,4 @@ Try It here - _TODO_
 </script>
 ```
 
-Try It here - https://codepen.io/netlicensing/full/QWwXRoQ
+See in action - https://codepen.io/netlicensing/full/QWwXRoQ
