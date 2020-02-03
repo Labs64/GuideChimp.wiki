@@ -1,8 +1,8 @@
-## Definition
+## Initialize
 ```javascript
 var guideChimp = new GuideChimp(tour);
 ```
-* `tour`: The name of the tour if you use html attributes to define steps or an array of steps. If you use html attributes and you only have one tour per page, the tour variable may be undefined
+* `tour`: The name of the tour if you use HTML attributes to define steps or an array of steps. If you use HTML attributes and you only have one tour per page, the tour variable may be undefined
 
 ## Options
 
@@ -20,11 +20,11 @@ var guideChimp = new GuideChimp(tour, options);
 * `showProgressbar`: Show progress bar (default true)
 * `interaction`: Interact with the highlighted components (default true)
 
-## Step Defenition
+## Step Definition
 
 You can define steps in two different ways:
 
-#### Html attributes
+### HTML Attributes
 
 You can use these HTML attributes:
 * `guidechimp`: Indicates tour
@@ -39,22 +39,22 @@ Example:
 
 ```html
 <!-- HTML-->
-<div class="myfirsttour-element"
-     guidechimp-myfirsttour
-     guidechimp-myfirsttour-step="1"
-     guidechimp-myfirsttour-title="Some step title"
-     guidechimp-myfirsttour-description="Some step description"
-     guidechimp-myfirsttour-position="top"
-     guidechimp-myfirsttour-interaction="false">
-     Some title
+<div class="mytour-element"
+     guidechimp-mytour
+     guidechimp-mytour-step="1"
+     guidechimp-mytour-title="Some step title"
+     guidechimp-mytour-description="Some step description"
+     guidechimp-mytour-position="top"
+     guidechimp-mytour-interaction="false">
+     YOUR-CONTENT-HERE
 </div>
 ```
 ```javascript
 // js
-var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
+var guideChimp = new GuideChimp('mytour', { position: 'bottom' });
 ```
-#### JS object
-Here are the set of options that you can pass while defining steps as the object:
+### JS object
+Here is the set of options that you can pass while defining steps as the object:
 
 * `element`: Query selector string or HTMLElement, if not defined, the tooltip will be centered on the screen
 * `step`: Optional parameter indicating step sequence number
