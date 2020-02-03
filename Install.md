@@ -30,3 +30,12 @@ Include the compiled files in your page:
 ```html
 <script src="path/guidechimp.min.js"></script>
 <link rel="stylesheet" href="path/guidechimp.min.css">
+```
+## 1) Using as ES6 module
+
+If you are using ES6 modules, import the library and the CSS file:
+
+```javascript
+import GuideChimp from 'guidechimp';
+import 'guidechimp/dist/guidechimp.min.css';
+```
