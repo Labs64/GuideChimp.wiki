@@ -25,9 +25,9 @@ See in action - _TODO_
             buttons: [
                 {
                     title: 'See more',
-                    class: 'NL_button button_main NL_dark_btn NL_wide_btn',
+                    class: 'button_style',
                     onClick: function () {
-                        window.location.href = 'http://nlic.io/nlTNB';
+                        alert("Step button click");
                     }
                 }
             ]
@@ -39,9 +39,9 @@ See in action - _TODO_
             buttons: [
                 {
                     title: 'See more',
-                    class: 'NL_button button_main NL_dark_btn NL_wide_btn',
+                    class: 'button_style',
                     onClick: function () {
-                        window.location.href = 'http://nlic.io/nlPTB';
+                        alert("Step button click");
                     }
                 }
             ]
