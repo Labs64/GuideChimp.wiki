@@ -66,6 +66,6 @@ Here is the set of options that you can pass while defining steps as the object:
 
 ## Methods
 
-* `guideChimp.start()`: Start the tour
-* `onBeforeChange`: This function is called before the step changes
-* `onAfterChange`: This function is called after the step changes
+* `start()`: Start the tour
+* `onBeforeChange()`: This function is called before the step changes
+* `onAfterChange()`: This function is called after the step changes
