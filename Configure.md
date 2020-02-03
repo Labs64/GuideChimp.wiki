@@ -62,11 +62,10 @@ Here is the set of options that you can pass while defining steps as the object:
 * `description`: Description on the tooltip
 * `position`: Preferred tooltip position
 * `interaction`: Interact with the highlighted element
-* `onBeforeChange`: The function is called before the step changes.
-* `onAfterChange`: The function is called before the step changes.
-* `buttons`: The custom buttons definitions
+* `buttons`: Custom buttons definitions
 
 ## Methods
 
 * `guideChimp.start()`: Start the tour
-* _TODO_
+* `onBeforeChange`: This function is called before the step changes
+* `onAfterChange`: This function is called after the step changes
