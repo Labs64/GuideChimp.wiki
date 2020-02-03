@@ -21,8 +21,16 @@ or execute following command in your Node.js environment:
 $ npm install guidechimp
 ```
 
+## 3) Installing as ES6 module
 
-## 3) Manual Installation
+If you are using ES6 modules, import the library and CSS file:
+
+```javascript
+import GuideChimp from 'guidechimp';
+import 'guidechimp/dist/guidechimp.min.css';
+```
+
+## 4) Manual Installation
 
 We strongly recommend that you use either a CDN or a package manager like npm. This will make it easier for you to deploy your project in different environments, and easily update GuideChimp when new versions are released. Nonetheless, if you prefer to integrate GuideChimp into your project manually, you can [download the release of your choice](https://github.com/Labs64/guidechimp/releases) from GitHub and copy the files from the `dist` directory into your project.
 
@@ -30,12 +38,4 @@ Include the compiled files in your page:
 ```html
 <script src="path/guidechimp.min.js"></script>
 <link rel="stylesheet" href="path/guidechimp.min.css">
-```
-## 4) Use as ES6 module
-
-If you are using ES6 modules, import the library and the CSS file:
-
-```javascript
-import GuideChimp from 'guidechimp';
-import 'guidechimp/dist/guidechimp.min.css';
 ```
