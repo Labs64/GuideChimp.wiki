@@ -1,4 +1,5 @@
 * [[GuideChimp|Home]]
   * [[Install|Install]]
   * [[Configure|Configure]]
-  * [[Examples|Examples]]
+  * [[Basic Usage]]
+    * [[Examples|Examples]]
