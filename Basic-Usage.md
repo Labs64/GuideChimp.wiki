@@ -17,36 +17,15 @@ See in action - _TODO_
 ## Basic Usage (JavaScript)
 ```html
 <script>
-var link = document.createElement('a');
-link.className = 'my-class';
-link.setAttribute('href', 'https://example.com');
-link.innerText = 'See more';
-
-var tour = [
+// init GuideChimp
+var guideChimp = new GuideChimp([
     {
-        element: '[data-id="id-1"]',
-        title: 'Try & Buy',
-        description: 'This licensing model is useful in case you want to distribute secure trial or demo version of your product. Trial licenses are granted for a short time and allow customers to try the product before buying it.',
-        buttons: [
-            {
-                title: 'See more',
-                class: 'button_style',
-                onClick() {
-                    alert('Step button click');
-                },
-            }
-        ]
+        element: '#step1',
+        title: 'Step title',
+        description: 'Step description',
     },
-    {
-        element: '[data-id="id-3"]',
-        title: 'Pricing Table',
-        description: 'Price and package in minutes without having to re-code or re-engineer back-office systems.',
-        buttons: [link],
-    }
-];
-
-var guideChimp = new GuideChimp(tour);
-
+]);
+// start tour
 guideChimp.start();
 </script>
 ```
