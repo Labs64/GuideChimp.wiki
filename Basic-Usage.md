@@ -18,13 +18,12 @@ See in action - _TODO_
 ```html
 <script>
 // init GuideChimp
-var guideChimp = new GuideChimp([
-    {
-        element: '#step1',
-        title: 'Step title',
-        description: 'Step description',
-    },
-]);
+var guideChimp = new GuideChimp([{
+    element: '#step1',
+    title: 'Step title',
+    description: 'Step description',
+}]);
+
 // start tour
 guideChimp.start();
 </script>
