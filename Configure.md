@@ -42,7 +42,7 @@ You can use these HTML attributes:
 
 If you have several tours on the page, you need to add a unique tour name to the attributes.
 
-Example:
+**Example:**
 ```html
 <!-- HTML-->
 <div class="mytour-element"
