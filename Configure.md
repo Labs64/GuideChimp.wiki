@@ -22,7 +22,23 @@ var guideChimp = new GuideChimp(tour, options);
 
 ## Methods
 
-* `start()`: Start the tour
+* `start(stepNumber = 0, useIndex = true)`: Start the tour
+   * `stepNumber`: The number of the step from which the tour begins. Default: 0
+   * `useIndex `: if set to true, the stepNumber will be used as step index instead of the step number. Default: true
+* `go(stepNumber = 0, useIndex = true)`: Go to specific step number
+  * `stepNumber`: The number of the step from which the tour begins. Default: 0
+  * `useIndex `: if set to true, the stepNumber will be used as step index instead of the step number.
+* `previous()`: Go to previous step
+* `next()`: Go to nextstep
+* `stop()`: Stop the tour
+* `on(event, callback)`: Register an event listener for a tour event.
+
+## Events
+* `onStart`: Called at the start of the tour
+* `onBeforeChange`: Called before the step changes
+* `onAfterChange`: Called after the step changes
+* `onStop`: Called when tour is stopped
+* `onComplete`: Called when tour is successfully completed
 
 ## Step Definition
 
