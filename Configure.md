@@ -28,7 +28,7 @@ You can define steps in two different ways:
 
 You can use these HTML attributes:
 * `data-guidechimp-name`: Indicates tour names (list)
-* `data-guidechimp-(tourname)-step`: Tour step number (Number)
+* `data-guidechimp-{tourname-}step`: Tour step number (Number)
 * `data-guidechimp-(tourname)-title`: Tour step title
 * `data-guidechimp-(tourname)-description`: Tour step description (HTML supported)
 * `data-guidechimp-(tourname)-position`: Position of the tour steps
