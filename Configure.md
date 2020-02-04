@@ -29,26 +29,25 @@ You can define steps in two different ways:
 You can use these HTML attributes:
 * `data-guidechimp-name`: Indicates tour names (list)
 * `data-guidechimp-{tourname-}step`: Tour step number (Number)
-* `data-guidechimp-(tourname)-title`: Tour step title
-* `data-guidechimp-(tourname)-description`: Tour step description (HTML supported)
-* `data-guidechimp-(tourname)-position`: Position of the tour steps
-* `data-guidechimp-(tourname)-interaction`: Interact with the highlighted components
+* `data-guidechimp-{tourname-}title`: Tour step title
+* `data-guidechimp-{tourname-}description`: Tour step description (HTML supported)
+* `data-guidechimp-{tourname-}position`: Position of the tour steps
+* `data-guidechimp-{tourname-}interaction`: Interact with the highlighted components
 
 If you have several tours on the page, you need to add a unique tour name to the attributes.
-Example:
 
+Example:
 ```html
 <!-- HTML-->
 <div class="mytour-element"
-     guidechimp-mytour
-     guidechimp-mytour-step="1"
-     guidechimp-mytour-title="Step title"
-     guidechimp-mytour-description="Step description"
-     guidechimp-mytour-position="top"
-     guidechimp-mytour-interaction="false">
+     data-guidechimp-name="mytour"
+     data-guidechimp-step="1"
+     data-guidechimp-title="Step title"
+     data-guidechimp-description="Step description">
      YOUR-CONTENT-HERE
 </div>
 ```
+
 ```javascript
 // js
 var guideChimp = new GuideChimp('mytour', { position: 'bottom' });
