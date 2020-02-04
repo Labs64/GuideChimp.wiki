@@ -27,12 +27,12 @@ You can define steps in two different ways:
 ### HTML Attributes
 
 You can use these HTML attributes:
-* `guidechimp`: Indicates tour
-* `guidechimp-step`: Tour step number (Number)
-* `guidechimp-title`: Tour step title
-* `guidechimp-description`: Tour step description (HTML supported)
-* `guidechimp-position`: Position of the tour steps
-* `guidechimp-interaction`: Interact with the highlighted components
+* `data-guidechimp-name`: Indicates tour names (list)
+* `data-guidechimp-(tourname)-step`: Tour step number (Number)
+* `data-guidechimp-(tourname)-title`: Tour step title
+* `data-guidechimp-(tourname)-description`: Tour step description (HTML supported)
+* `data-guidechimp-(tourname)-position`: Position of the tour steps
+* `data-guidechimp-(tourname)-interaction`: Interact with the highlighted components
 
 If you have several tours on the page, you need to add a unique tour name to the attributes.
 Example:
