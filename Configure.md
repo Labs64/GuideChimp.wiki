@@ -23,8 +23,6 @@ var guideChimp = new GuideChimp(tour, options);
 ## Methods
 
 * `start()`: Start the tour
-* `onBeforeChange()`: This function is called before the step changes
-* `onAfterChange()`: This function is called after the step changes
 
 ## Step Definition
 
@@ -33,30 +31,40 @@ You can define steps in two different ways:
 ### HTML Attributes
 
 You can use these HTML attributes:
-* `data-guidechimp-name`: Indicates tour names (list)
-* `data-guidechimp-{tourname-}step`: Tour step number (Number)
-* `data-guidechimp-{tourname-}title`: Tour step title
-* `data-guidechimp-{tourname-}description`: Tour step description (HTML supported)
-* `data-guidechimp-{tourname-}position`: Position of the tour steps
-* `data-guidechimp-{tourname-}interaction`: Interact with the highlighted components
+* `data-guidechimp-tour`: Indicates the name of the tour or tours. The names of several tours are separated by a comma
+* `data-guidechimp-step`: Tour step number (Number)
+* `data-guidechimp-title`: Tour step title
+* `data-guidechimp-description`: Tour step description (HTML supported)
+* `data-guidechimp-position`: Position of the tour steps
+* `data-guidechimp-interaction`: Interact with the highlighted components
 
-If you have several tours on the page, you need to add a unique tour name to the attributes.
+If you use an html element in several tours and you need to redefine the attributes for a specific step of the tour, add the name of your tour to the attribute name. Example data-guidechimp-{mytourname}-position="top"
 
 **Example:**
 ```html
 <!-- HTML-->
-<div class="mytour-element"
-     data-guidechimp-name="mytour"
+<div class="myfirsttour-element"
+     data-guidechimp-name="myfirsttour"
      data-guidechimp-step="1"
      data-guidechimp-title="Step title"
      data-guidechimp-description="Step description">
+     YOUR-CONTENT-HERE
+</div>
+<div class="myfirsttour-and-mysecondttour-element"
+     data-guidechimp-name="myfirsttour,mysecondttour"
+     data-guidechimp-myfirsttour-step="2"
+     data-guidechimp-mysecondttour-step="1"
+     data-guidechimp-myfirsttour-description="myfirsttour step description"
+     data-guidechimp-mysecondttour-description="mysecondttour step description"
+     data-guidechimp-position="bottom" // common to all tours using this html element
+>
      YOUR-CONTENT-HERE
 </div>
 ```
 
 ```javascript
 // js
-var guideChimp = new GuideChimp('mytour', { position: 'bottom' });
+var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
 ```
 ### JS object
 Here is the set of options that you can pass while defining steps as the object:
@@ -67,5 +75,10 @@ Here is the set of options that you can pass while defining steps as the object:
 * `description`: Description on the tooltip
 * `position`: Preferred tooltip position
 * `interaction`: Interact with the highlighted element
-* `buttons`: Custom buttons definitions
+* `buttons`: Definitions of custom buttons. It can be an object or an HTML element, properties for the object:
+  * `tag`: Button tag to render. Default: "button"
   * `title`: Button title
+  * `class`: Button classes
+  * `onClick`: This listener function is called on the onclick event.
+* `onBeforeChange()`: This listener function is called before the step changes.
+* `onAfterChange()`: This listener function is called after the step changes.
