@@ -20,6 +20,12 @@ var guideChimp = new GuideChimp(tour, options);
 * `showProgressbar`: Show progress bar (default true)
 * `interaction`: Interact with the highlighted components (default true)
 
+## Methods
+
+* `start()`: Start the tour
+* `onBeforeChange()`: This function is called before the step changes
+* `onAfterChange()`: This function is called after the step changes
+
 ## Step Definition
 
 You can define steps in two different ways:
@@ -63,9 +69,3 @@ Here is the set of options that you can pass while defining steps as the object:
 * `interaction`: Interact with the highlighted element
 * `buttons`: Custom buttons definitions
   * `title`: Button title
-
-## Methods
-
-* `start()`: Start the tour
-* `onBeforeChange()`: This function is called before the step changes
-* `onAfterChange()`: This function is called after the step changes
