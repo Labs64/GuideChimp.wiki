@@ -1,14 +1,14 @@
 ## Basic Usage (HTML)
 ```javascript
-const guideChimp = new GuideChimp();
+const guideChimp = new GuideChimp('mytour');
 guideChimp.start();
 ```
 
 ```html
-<div guidechimp="tour-one"
-     guidechimp-step="1"
-     guidechimp-title="Title: Step 1"
-     guidechimp-description="Description: Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
+<div data-guidechimp-name="mytour"
+     data-guidechimp-step="1"
+     data-guidechimp-title="Title: Step 1"
+     data-guidechimp-description="Description: Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
 </div>
 ```
 
