@@ -62,6 +62,7 @@ Here is the set of options that you can pass while defining steps as the object:
 * `position`: Preferred tooltip position
 * `interaction`: Interact with the highlighted element
 * `buttons`: Custom buttons definitions
+  * `title`: Button title
 
 ## Methods
 
