@@ -12,7 +12,7 @@ guideChimp.start();
 </div>
 ```
 
-See in action - _TODO_
+_See in action - TODO_
 
 ## Basic Usage (JavaScript)
 ```html
@@ -29,4 +29,4 @@ guideChimp.start();
 </script>
 ```
 
-See in action - https://codepen.io/netlicensing/full/QWwXRoQ
+_See in action - https://codepen.io/netlicensing/full/QWwXRoQ_
