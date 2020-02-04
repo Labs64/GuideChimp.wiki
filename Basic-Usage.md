@@ -7,8 +7,8 @@ guideChimp.start();
 ```html
 <div data-guidechimp-tour="mytour"
      data-guidechimp-step="1"
-     data-guidechimp-title="Title: Step 1"
-     data-guidechimp-description="Description: Lorem Ipsum is simply dummy text of the printing and typesetting industry.">
+     data-guidechimp-title="Step 1"
+     data-guidechimp-description="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
 </div>
 ```
 
@@ -20,8 +20,8 @@ See in action - _TODO_
 // init GuideChimp
 var guideChimp = new GuideChimp([{
     element: '#step1',
-    title: 'Title: Step 1',
-    description: 'Description: Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
+    title: 'Step 1',
+    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
 }]);
 
 // start tour
