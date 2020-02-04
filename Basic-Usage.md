@@ -20,8 +20,8 @@ See in action - _TODO_
 // init GuideChimp
 var guideChimp = new GuideChimp([{
     element: '#step1',
-    title: 'Step title',
-    description: 'Step description',
+    title: 'Title: Step 1',
+    description: 'Description: Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
 }]);
 
 // start tour
