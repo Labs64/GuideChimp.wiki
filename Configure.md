@@ -91,26 +91,26 @@ var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
 
 Following options can be used to configure tour via JavaScript:
 
-* `element`: Query selector string or HTMLElement, if not defined, the tooltip will be centred on the screen
-* `step`: Optional parameter indicating the step sequence number
-* `title`: Title on the tooltip
-* `description`: Description on the tooltip
-* `position`: Preferred tooltip position
-* `interaction`: Interact with the highlighted element
+* `element`: Query selector string or HTML element; if not defined, the tooltip will be centred on the screen
+* `step`: Step number _(optional)_
+* `title`: Tour step title
+* `description`: Tour Step description
+* `position`: Position of the tour steps
+* `interaction`: Allow interaction with the highlighted components
 * `buttons`: Definitions of custom buttons. It can be an object or an HTML element, properties for the object:
-  * `tag`: Button tag to render. Default: "button"
+  * `tag`: HTML element to be used for button rendering _(default: "button")_
   * `title`: Button title
-  * `class`: Button classes
-  * `onClick`: This listener function is called on the onClick event.
-* `onBeforeChange()`: This listener function is called before the step changes.
-* `onAfterChange()`: This listener function is called after the step changes.
+  * `class`: Button style class(-es)
+  * `onClick`: Listener function called on the element click
+* `onBeforeChange()`: Listener function called before the step change
+* `onAfterChange()`: Listener function called after the step change
 
 #### Example
 
 ```javascript
 var tour = [
     {
-        element: '#id',
+        element: '#element-id',
         title: 'Step title',
         description: 'Step description',
         buttons: [
