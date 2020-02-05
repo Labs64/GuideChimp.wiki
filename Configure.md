@@ -12,7 +12,7 @@ Options can be used to control GuideChimp behaviour and look-and-feel.
 var guideChimp = new GuideChimp(tour, options);
 ```
 
-* `position`: Define position of the tour steps (_top, bottom, right_ or _left_) _(default: 'top')_
+* `position`: Define the position of the tour steps (_top, bottom, right_ or _left_) _(default: 'top')_
 * `useKeyboard`: Allow keyboard navigation between the steps _(default: true)_
 * `exitEscape`: Stop tour on escape click _(default: true)_
 * `exitOverlay`: Stop tour on overlay click _(default: true)_
@@ -38,12 +38,12 @@ var guideChimp = new GuideChimp(tour, options);
 * `onStart`: Called at the start of the tour
 * `onBeforeChange`: Called before the step change
 * `onAfterChange`: Called after the step change
-* `onStop`: Called when tour is stopped
-* `onComplete`: Called when tour is completed
+* `onStop`: Called when the tour is stopped
+* `onComplete`: Called when the tour is completed
 
 ## Step Definition
 
-You can define steps in two different ways (HTML Attributes or JavaScript Object):
+You can define steps in two different ways ([HTML Attributes](#html-attributes) or [JavaScript Object](#javascript-object)):
 
 ### HTML Attributes
 
@@ -91,8 +91,8 @@ var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
 
 Following options can be used to configure tour via JavaScript:
 
-* `element`: Query selector string or HTMLElement, if not defined, the tooltip will be centered on the screen
-* `step`: Optional parameter indicating step sequence number
+* `element`: Query selector string or HTMLElement, if not defined, the tooltip will be centred on the screen
+* `step`: Optional parameter indicating the step sequence number
 * `title`: Title on the tooltip
 * `description`: Description on the tooltip
 * `position`: Preferred tooltip position
@@ -101,7 +101,7 @@ Following options can be used to configure tour via JavaScript:
   * `tag`: Button tag to render. Default: "button"
   * `title`: Button title
   * `class`: Button classes
-  * `onClick`: This listener function is called on the onclick event.
+  * `onClick`: This listener function is called on the onClick event.
 * `onBeforeChange()`: This listener function is called before the step changes.
 * `onAfterChange()`: This listener function is called after the step changes.
 
