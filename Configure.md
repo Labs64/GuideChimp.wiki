@@ -56,26 +56,28 @@ Use these HTML attributes:
 * `data-guidechimp-position`: Position of the tour steps
 * `data-guidechimp-interaction`: Interact with the highlighted components
 
-In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp{-tourname}-position="top"`
+In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp{-tourname}-title`
 
-**Example:**
+#### Examples
+
 ```html
 <!-- HTML-->
-<div class="myfirsttour-element"
-     data-guidechimp-name="myfirsttour"
+<div class="tour-element"
+     data-guidechimp-name="tour"
      data-guidechimp-step="1"
      data-guidechimp-title="Step title"
      data-guidechimp-description="Step description">
      YOUR-CONTENT-HERE
 </div>
-<div class="myfirsttour-and-mysecondttour-element"
-     data-guidechimp-name="myfirsttour,mysecondttour"
-     data-guidechimp-myfirsttour-step="2"
-     data-guidechimp-mysecondttour-step="1"
-     data-guidechimp-myfirsttour-description="myfirsttour step description"
-     data-guidechimp-mysecondttour-description="mysecondttour step description"
-     data-guidechimp-position="bottom" // common to all tours using this html element
->
+
+<div class="tour-element"
+     data-guidechimp-name="tour1,tour2"
+     data-guidechimp-tour1-step="2"
+     data-guidechimp-tour2-step="1"
+     data-guidechimp-title="Step title"
+     data-guidechimp-tour1-description="Step description"
+     data-guidechimp-tour2-description="Step description"
+     data-guidechimp-position="bottom">  // common for all defined for this element tours
      YOUR-CONTENT-HERE
 </div>
 ```
@@ -84,7 +86,9 @@ In case the same HTML element being used in the multiple tours, you can define t
 // js
 var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
 ```
+
 ### JS object
+
 Here is the set of options that you can pass while defining steps as the object:
 
 * `element`: Query selector string or HTMLElement, if not defined, the tooltip will be centered on the screen
