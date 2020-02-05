@@ -2,23 +2,23 @@
 ```javascript
 var guideChimp = new GuideChimp(tour);
 ```
-* `tour`: The name of the tour if you use HTML attributes to define steps or an array of steps. If you use HTML attributes and you only have one tour per page, the tour variable may be undefined
+* `tour`: The name of the tour if HTML configuration being used or tour JavaScript object.
 
 ## Options
 
-GuideChimp can be initialized with the following options.
+Options can be used to control GuideChimp behaviour and look-and-feel.
 
 ```javascript
 var guideChimp = new GuideChimp(tour, options);
 ```
 
-* `position`: Define position of the tour steps (top, bottom, right or left) (default 'top')
-* `useKeyboard`: Allow keyboard navigation between the steps (default true)
-* `exitEscape`: Stop tour on escape click (default true)
-* `exitOverlay`: Stop tour on overlay click (default true)
-* `showPagination`: Show pagination (default true)
-* `showProgressbar`: Show progress bar (default true)
-* `interaction`: Interact with the highlighted components (default true)
+* `position`: Define position of the tour steps (top, bottom, right or left) _(default 'top')_
+* `useKeyboard`: Allow keyboard navigation between the steps _(default true)_
+* `exitEscape`: Stop tour on escape click _(default true)_
+* `exitOverlay`: Stop tour on overlay click _(default true)_
+* `showPagination`: Show pagination _(default true)_
+* `showProgressbar`: Show progress bar _(default true)_
+* `interaction`: Allow interaction with the highlighted components _(default true)_
 
 ## Methods
 
