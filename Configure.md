@@ -24,10 +24,10 @@ var guideChimp = new GuideChimp(tour, options);
 
 * `start(stepNumber = 0, useIndex = true)`: Start the tour
    * `stepNumber`: Step number to start the tour from _(default: 0)_
-   * `useIndex `: Use step index instead of the step number _(default: true)_
+   * `useIndex`: Use step index instead of the step number _(default: true)_
 * `go(stepNumber = 0, useIndex = true)`: Go to the specific step number
   * `stepNumber`: Step number to continue the tour from _(default: 0)_
-  * `useIndex `: Use step index instead of the step number _(default: true)_
+  * `useIndex`: Use step index instead of the step number _(default: true)_
 * `previous()`: Go to the previous step
 * `next()`: Go to the next step
 * `stop()`: Stop the tour
@@ -99,7 +99,7 @@ Following options can be used to configure tour via JavaScript:
 * `position`: Position of the tour steps
 * `interaction`: Allow interaction with the highlighted components
 * `buttons`: Custom call to action buttons; can be an object or HTML element, properties for the object
-  * `tag`: HTML element to be used for button rendering _(default: 'button')_
+  * `tagname`: HTML element to be used for button rendering _(default: 'button')_
   * `title`: Button title
   * `class`: Button style class(-es)
   * `onClick`: Listener function called on the element click
