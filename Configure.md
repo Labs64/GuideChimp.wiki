@@ -56,7 +56,7 @@ Use these HTML attributes:
 * `data-guidechimp-position`: Position of the tour steps
 * `data-guidechimp-interaction`: Interact with the highlighted components
 
-In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp-{tourname}-title`
+In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp{-tourname}-title`
 
 #### Example
 
