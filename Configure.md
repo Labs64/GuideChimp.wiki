@@ -85,7 +85,7 @@ In case the same HTML element being used in the multiple tours, you can define t
 
 ```javascript
 // js
-var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
+var guideChimp = new GuideChimp('tour', { position: 'bottom' });
 ```
 
 ### JavaScript Object
