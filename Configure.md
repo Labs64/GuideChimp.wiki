@@ -108,6 +108,21 @@ Following options can be used to configure tour via JavaScript:
 #### Example
 
 ```javascript
-var guideChimp = new GuideChimp(tour, options);
-
+var tour = [
+    {
+        element: '#id',
+        title: 'Step title',
+        description: 'Step description',
+        buttons: [
+            {
+                title: 'See more',
+                class: 'tour-button',
+                onClick: function () {
+                    alert("Step button click");
+                }
+            }
+        ]
+    },
+];
+var guideChimp = new GuideChimp(tour);
 ```
