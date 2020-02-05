@@ -12,33 +12,34 @@ Options can be used to control GuideChimp behaviour and look-and-feel.
 var guideChimp = new GuideChimp(tour, options);
 ```
 
-* `position`: Define position of the tour steps (top, bottom, right or left) _(default 'top')_
-* `useKeyboard`: Allow keyboard navigation between the steps _(default true)_
-* `exitEscape`: Stop tour on escape click _(default true)_
-* `exitOverlay`: Stop tour on overlay click _(default true)_
-* `showPagination`: Show pagination _(default true)_
-* `showProgressbar`: Show progress bar _(default true)_
-* `interaction`: Allow interaction with the highlighted components _(default true)_
+* `position`: Define position of the tour steps (_top, bottom, right_ or _left_) _(default: 'top')_
+* `useKeyboard`: Allow keyboard navigation between the steps _(default: true)_
+* `exitEscape`: Stop tour on escape click _(default: true)_
+* `exitOverlay`: Stop tour on overlay click _(default: true)_
+* `showPagination`: Show pagination _(default: true)_
+* `showProgressbar`: Show progress bar _(default: true)_
+* `interaction`: Allow interaction with the highlighted components _(default: true)_
 
 ## Methods
 
 * `start(stepNumber = 0, useIndex = true)`: Start the tour
-   * `stepNumber`: The number of the step from which the tour begins. Default: 0
-   * `useIndex `: if set to true, the stepNumber will be used as step index instead of the step number. Default: true
-* `go(stepNumber = 0, useIndex = true)`: Go to specific step number
-  * `stepNumber`: The number of the step from which the tour begins. Default: 0
-  * `useIndex `: if set to true, the stepNumber will be used as step index instead of the step number.
-* `previous()`: Go to previous step
-* `next()`: Go to nextstep
+   * `stepNumber`: Step number to start the tour from _(default: 0)_
+   * `useIndex `: Use step number instead of the step index _(default: true)_
+* `go(stepNumber = 0, useIndex = true)`: Go to the specific step number
+  * `stepNumber`: Step number to continue the tour from _(default: 0)_
+  * `useIndex `: Use step number instead of the step-index _(default: true)_
+* `previous()`: Go to the previous step
+* `next()`: Go to the next step
 * `stop()`: Stop the tour
-* `on(event, callback)`: Register an event listener for a tour event.
+* `on(event, callback)`: Register an event listener for a tour event
 
 ## Events
+
 * `onStart`: Called at the start of the tour
-* `onBeforeChange`: Called before the step changes
-* `onAfterChange`: Called after the step changes
+* `onBeforeChange`: Called before the step change
+* `onAfterChange`: Called after the step change
 * `onStop`: Called when tour is stopped
-* `onComplete`: Called when tour is successfully completed
+* `onComplete`: Called when tour is completed
 
 ## Step Definition
 
@@ -46,15 +47,16 @@ You can define steps in two different ways:
 
 ### HTML Attributes
 
-You can use these HTML attributes:
-* `data-guidechimp-tour`: Indicates the name of the tour or tours. The names of several tours are separated by a comma
-* `data-guidechimp-step`: Tour step number (Number)
+Use these HTML attributes:
+
+* `data-guidechimp-tour`: Name of the tour(-s); multiple tours need to be separated by a comma
+* `data-guidechimp-step`: Tour step number (number)
 * `data-guidechimp-title`: Tour step title
 * `data-guidechimp-description`: Tour step description (HTML supported)
 * `data-guidechimp-position`: Position of the tour steps
 * `data-guidechimp-interaction`: Interact with the highlighted components
 
-If you use an html element in several tours and you need to redefine the attributes for a specific step of the tour, add the name of your tour to the attribute name. Example data-guidechimp-{mytourname}-position="top"
+In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp{-tourname}-position="top"`
 
 **Example:**
 ```html
