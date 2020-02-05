@@ -43,7 +43,7 @@ var guideChimp = new GuideChimp(tour, options);
 
 ## Step Definition
 
-You can define steps in two different ways:
+You can define steps in two different ways (HTML Attributes or JavaScript Object):
 
 ### HTML Attributes
 
@@ -58,7 +58,7 @@ Use these HTML attributes:
 
 In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp{-tourname}-title`
 
-#### Examples
+#### Example
 
 ```html
 <!-- HTML-->
@@ -87,9 +87,9 @@ In case the same HTML element being used in the multiple tours, you can define t
 var guideChimp = new GuideChimp('myfirsttour', { position: 'bottom' });
 ```
 
-### JS object
+### JavaScript Object
 
-Here is the set of options that you can pass while defining steps as the object:
+Following options can be used to configure tour via JavaScript:
 
 * `element`: Query selector string or HTMLElement, if not defined, the tooltip will be centered on the screen
 * `step`: Optional parameter indicating step sequence number
@@ -104,3 +104,10 @@ Here is the set of options that you can pass while defining steps as the object:
   * `onClick`: This listener function is called on the onclick event.
 * `onBeforeChange()`: This listener function is called before the step changes.
 * `onAfterChange()`: This listener function is called after the step changes.
+
+#### Example
+
+```javascript
+var guideChimp = new GuideChimp(tour, options);
+
+```
