@@ -97,8 +97,8 @@ Following options can be used to configure tour via JavaScript:
 * `description`: Tour Step description
 * `position`: Position of the tour steps
 * `interaction`: Allow interaction with the highlighted components
-* `buttons`: Definitions of custom buttons. It can be an object or an HTML element, properties for the object:
-  * `tag`: HTML element to be used for button rendering _(default: "button")_
+* `buttons`: Custom call to action buttons; can be an object or HTML element, properties for the object
+  * `tag`: HTML element to be used for button rendering _(default: 'button')_
   * `title`: Button title
   * `class`: Button style class(-es)
   * `onClick`: Listener function called on the element click
