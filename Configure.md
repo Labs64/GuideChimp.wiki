@@ -63,7 +63,7 @@ In case the same HTML element being used in the multiple tours, you can define t
 ```html
 <!-- Single tour -->
 <div class="tour-element"
-     data-guidechimp-name="tour"
+     data-guidechimp-tour="tour"
      data-guidechimp-step="1"
      data-guidechimp-title="Step title"
      data-guidechimp-description="Step description">
@@ -72,7 +72,7 @@ In case the same HTML element being used in the multiple tours, you can define t
 
 <!-- Multiple tours -->
 <div class="tour-element"
-     data-guidechimp-name="tour1,tour2"
+     data-guidechimp-tour="tour1,tour2"
      data-guidechimp-tour1-step="2"
      data-guidechimp-tour2-step="1"
      data-guidechimp-title="Step title"
@@ -85,7 +85,7 @@ In case the same HTML element being used in the multiple tours, you can define t
 
 ```javascript
 // js
-var guideChimp = new GuideChimp('tour', { position: 'bottom' });
+var guideChimp = new GuideChimp('tour');
 ```
 
 ### JavaScript Object
