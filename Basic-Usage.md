@@ -30,3 +30,7 @@ guideChimp.start();
 ```
 
 _See in action - https://codepen.io/netlicensing/full/QWwXRoQ_
+
+## Examples
+
+See other GuideChimp examples [here](Examples).
