@@ -61,7 +61,7 @@ In case the same HTML element being used in the multiple tours, you can define t
 #### Example
 
 ```html
-<!-- HTML-->
+<!-- Single tour -->
 <div class="tour-element"
      data-guidechimp-name="tour"
      data-guidechimp-step="1"
@@ -70,6 +70,7 @@ In case the same HTML element being used in the multiple tours, you can define t
      YOUR-CONTENT-HERE
 </div>
 
+<!-- Multiple tours -->
 <div class="tour-element"
      data-guidechimp-name="tour1,tour2"
      data-guidechimp-tour1-step="2"
