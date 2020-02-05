@@ -24,10 +24,10 @@ var guideChimp = new GuideChimp(tour, options);
 
 * `start(stepNumber = 0, useIndex = true)`: Start the tour
    * `stepNumber`: Step number to start the tour from _(default: 0)_
-   * `useIndex`: Use step index instead of the step number _(default: true)_
+   * `useIndex`: Use step index (top-down step position in HTML document) instead of the step number (`step` or `data-guidechimp-step` attribute) _(default: true)_
 * `go(stepNumber = 0, useIndex = true)`: Go to the specific step number
   * `stepNumber`: Step number to continue the tour from _(default: 0)_
-  * `useIndex`: Use step index instead of the step number _(default: true)_
+  * `useIndex`: Use step index (top-down step position in HTML document) instead of the step number (`step` or `data-guidechimp-step` attribute) _(default: true)_
 * `previous()`: Go to the previous step
 * `next()`: Go to the next step
 * `stop()`: Stop the tour
