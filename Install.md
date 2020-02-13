@@ -6,7 +6,7 @@ In order to use GuideChimp, you must include the compiled and minified JavaScrip
 - jsDelivr - https://www.jsdelivr.com/package/npm/guidechimp
 
 
-## 2) Installing with Node.js / npm
+## 2) Install as Node.js/npm Module
 
 GuideChimp is available on [npmjs](https://www.npmjs.com/package/guidechimp). Add the following to your `package.json` file and then run `npm install`:
 ```json
@@ -15,13 +15,13 @@ GuideChimp is available on [npmjs](https://www.npmjs.com/package/guidechimp). Ad
 }
 ```
 
-or execute following command in your Node.js environment:
+or execute the following command in your Node.js environment:
 
 ```bash
 $ npm install guidechimp
 ```
 
-## 3) Installing as ES6 module
+## 3) Install as ES6 Module
 
 If you are using ES6 modules, import the library and CSS file:
 
