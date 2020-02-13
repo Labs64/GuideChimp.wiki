@@ -41,5 +41,5 @@ Include the compiled files in your HTML page:
 ```
 GuideChimp styles can be imported directly in your CSS files:
 ```css
-@import url('guidechimp/dist/guidechimp.min.css')
+@import url('guidechimp/dist/guidechimp.min.css');
 ```
