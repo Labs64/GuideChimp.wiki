@@ -128,3 +128,12 @@ var tour = [
 var guideChimp = new GuideChimp(tour);
 guideChimp.start();
 ```
+
+## Styling
+
+You can override GuideChimp [styles](https://github.com/Labs64/GuideChimp/blob/master/src/assets/scss/imports/_base.scss) and define your individual Look and Feel for the visual elements.
+```css
+.gc-highlight {
+    background: none;
+}
+```
