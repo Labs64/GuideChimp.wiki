@@ -126,4 +126,5 @@ var tour = [
     },
 ];
 var guideChimp = new GuideChimp(tour);
+guideChimp.start();
 ```
