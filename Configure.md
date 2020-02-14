@@ -143,7 +143,7 @@ You can override GuideChimp [styles](https://github.com/Labs64/GuideChimp/blob/m
 
 /* Change overlay color and transparency */
 .gc-overlay {
-    opacity: 0.7;
+    opacity: 0.5;
     background-color: #F08B53;
 }
 
