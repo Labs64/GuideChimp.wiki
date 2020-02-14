@@ -6,3 +6,8 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Basic Usage (HTML)** - https://codepen.io/netlicensing/full/RwPwRNw
 * **Single Step / PopUp** - https://codepen.io/netlicensing/full/vYOLGbW
 * **Embedded Video** - https://codepen.io/netlicensing/full/vYOLGbW
+
+***
+
+- [NetLicensing Website](https://netlicensing.io/licensing-models/?guidechimp=on) - Licensing Models Sample Tour
+- [NetLicensing UI](https://ui.netlicensing.io/#/login?cr=ZGVtbzpkZW1v&utm_source=GitHub&utm_medium=website&utm_campaign=GuideChimp_demo&utm_content=demo) Guided Tour
