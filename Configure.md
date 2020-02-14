@@ -136,7 +136,20 @@ You can override GuideChimp [styles](https://github.com/Labs64/GuideChimp/blob/m
 #### Example (override elements highlight area background)
 
 ```css
+/* Change the background of the highlighted element */
 .gc-highlight {
     background: none;
 }
+
+/* Change overlay color and transparency */
+.gc-overlay {
+    opacity: 0.7;
+    background-color: #F08B53;
+}
+
+/* Change progressbar color */
+.gc-progressbar {
+    background-color: #7B2A10;
+}
+
 ```
