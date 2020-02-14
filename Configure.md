@@ -152,4 +152,14 @@ You can override GuideChimp [styles](https://github.com/Labs64/GuideChimp/blob/m
     background-color: #7B2A10;
 }
 
+/* Wide tooltip */
+.gc-tooltip {
+    min-width: 700px;
+    max-width: 800px;
+}
+
+/* Extended (high) decription area */
+.gc-description {
+    max-height: 500px;
+}
 ```
