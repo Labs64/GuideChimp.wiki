@@ -92,13 +92,13 @@ var guideChimp = new GuideChimp('tour');
 
 Following options can be used to configure tour via JavaScript:
 
-* `element`: Query selector string or HTML element; if not defined, the tooltip will be centred on the screen
+* `element`: Query selector string or HTML element; if not defined, the tooltip will be centred on the screen. [Verify selector](https://gist.github.com/r-brown/e0d4fde1e14e792b4ec155b0f6f06e7a)
 * `step`: Step number _(optional)_
 * `title`: Tour step title
 * `description`: Tour Step description
 * `position`: Position of the tour steps
 * `interaction`: Allow interaction with the highlighted components
-* `buttons`: Custom call to action buttons; can be an object or HTML element
+* `buttons`: Custom action buttons; can be an object or HTML element
   * `tagName`: HTML element to be used for button rendering _(default: 'button')_
   * `title`: Button title
   * `class`: Button style class(-es)
