@@ -27,7 +27,7 @@ GuideChimp.extend(removeAttribution);
 <script src="path/to/guidechimp/dist/plugins/multiPage.js"></script>
 <script src="path/to/guidechimp/dist/plugins/removeAttribution.js"></script>
 
-<!-- Load plugin as guideChimpPlugin{PLUGIN_NAME} -->
+<!-- Load plugin as guideChimpPlugin{PluginName} -->
 <script>
     GuideChimp.extend(guideChimpPluginMultiPage);
     GuideChimp.extend(guideChimpPluginRemoveAttribution);
