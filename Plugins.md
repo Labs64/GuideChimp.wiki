@@ -139,24 +139,30 @@ _second-page.html_
 <script>
     GuideChimp.extend(guideChimpPluginMultiPage);
 
-    var tour = [
+     var tour = [
         {
             element: '#step1',
             title: 'Step 1',
             description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-            page: 'first-page.html',
+            multiPage: {
+                page: 'first-page.html',
+            },
         },
         {
             element: '#step2',
             title: 'Step 2',
             description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-            page: 'second-page.html',
+            multiPage: {
+                page: 'second-page.html',
+            },
         },
         {
             element: '#step3',
             title: 'Step 3',
             description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-            page: 'first-page.html',
+            multiPage: {
+                page: 'first-page.html',
+            },
         },
     ];
 
