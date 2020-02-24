@@ -56,7 +56,7 @@ export default (GuideChimpClass, GuideChimpFactory, ...args) => {
     GuideChimpClass.prototype.someMyMethod = (...args) => {};
 
     // extend GuideChimp
-    // e.g. add GuideChimp.clone()
+    // e.g. add GuideChimp.someMyMethod()
     GuideChimpFactory.someMyMethod = (...args) => {};
 
     // overriding existing API
