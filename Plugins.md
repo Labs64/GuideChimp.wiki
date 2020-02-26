@@ -121,7 +121,7 @@ GuideChimp.extend(guideChimpPluginMultiPage);
         },
     ];
 
-    const guide = GuideChimp(tour);
+    var guide = GuideChimp(tour);
 
     // detect that the tour should be continued, and automatically continue the tour with the necessary step
     guide.continue();
@@ -166,7 +166,7 @@ _second-page.html_
         },
     ];
 
-    const guide = GuideChimp(tour);
+    var guide = GuideChimp(tour);
 
     // detect that the tour should be continued, and automatically continue the tour with the necessary step
     guide.continue();
