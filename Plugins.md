@@ -1,6 +1,3 @@
-## Plugin
-_Work in Progress section_
-
 GuideChimp can be extended using out-of-the-box and third-party plugins.
 
 By default, GuideChimp comes with core code only and no installed plugins. 
