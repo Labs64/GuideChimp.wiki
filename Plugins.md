@@ -32,6 +32,8 @@ GuideChimp.extend(removeAttribution);
 </script>
 ```
 
-##  Customize
+## Plugins Development
 
 You can contribute and create own GuideChimp Plugin to meet various needs; e.g. integrate with other services such as User Surveys, Analytics, Collaboration and many others.
+
+Use GuideChimp [plugin boilerplate](https://github.com/Labs64/GuideChimp/tree/master/plugins/boilerplate) as a starting point for your plugin development.
