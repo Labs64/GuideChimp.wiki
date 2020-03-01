@@ -1,4 +1,5 @@
 GuideChimp can be extended using built-in and third-party plugins.
+
 You can enable multiple plugins based on your needs.
 
 ## Enable Plugin as ES6 Module
@@ -32,37 +33,5 @@ GuideChimp.extend(removeAttribution);
 ```
 
 ##  Customize
-You can create your own GuideChimp plugin to meet various needs.
 
-Feel free to open a pull request to share your plugin.
-
-GuideChimp plugin template:
-```javascript
-
-
-/**
- * GuideChimp Plugin Template
- * @param GuideChimpClass
- * @param GuideChimpFactory
- * @param args my custom arguments
- */
-export default (GuideChimpClass, GuideChimpFactory, ...args) => {
-    // extend GuideChimp()
-    // e.g. add GuideChimp(tour).someMyMethod()
-    GuideChimpClass.prototype.someMyMethod = (...args) => {};
-
-    // extend GuideChimp
-    // e.g. add GuideChimp.someMyMethod()
-    GuideChimpFactory.someMyMethod = (...args) => {};
-
-    // overriding existing API
-    // e.g. extend GuideChimp().init()
-    const parentInit = GuideChimpClass.prototype.init;
-    GuideChimpClass.prototype.init = () => {
-        parentInit();
-
-        // some my extra code
-        //...
-    };
-};
-```
+You can contribute and create own GuideChimp Plugin to meet various needs; e.g. integrate with other services such as User Surveys, Analytics, Collaboration and many others.
