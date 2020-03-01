@@ -1,39 +1,112 @@
-GuideChimp can be extended using built-in and third-party plugins.
+## Build-in Plugins
 
-You can enable multiple plugins based on your needs.
+### Open Source
+* **multiPage** - Use guided tour accross the pages
 
-## Enable Plugin as ES6 Module
+### Commercial
+* **removeAttribution** - remove "Made with GuideChimp" attribution
 
-```javascript
-// core
-import GuideChimp from 'guidechimp';
+## Third-Party Plugins
+* _TODO_
 
-// plugins
-import multiPage from 'guidechimp/dist/plugins/multiPage';
-import removeAttribution from 'guidechimp/dist/plugins/removeAttribution';
-// ...
+## MultiPage
+The multiPage plugin expands the features of the GuideChimp allowing you to use guided tour across the pages.
 
-// enable plugins
-GuideChimp.extend(multiPage);
-GuideChimp.extend(removeAttribution);
-```
+MultiPage plugin adds a new `.continue()` method, which automatically starts a tour in case it needs to be continued.
 
-## Enable Plugin as HTML Dependency
-
+_first-page.html_
 ```html
-<script src="guidechimp/dist/guidechimp.min.js"></script>
-<script src="guidechimp/dist/plugins/multiPage.js"></script>
-<script src="guidechimp/dist/plugins/removeAttribution.js"></script>
-
-<!-- Enable plugin as guideChimpPlugin{PluginName} -->
+<div id="step1">First step</div>
+<div id="step3">Third step</div>
+<div><button id="startTour" class="start-tour">Start Tour</button></div>
 <script>
-    GuideChimp.extend(guideChimpPluginMultiPage);
-    GuideChimp.extend(guideChimpPluginRemoveAttribution);
+GuideChimp.extend(guideChimpPluginMultiPage);
+
+     var tour = [
+        {
+            element: '#step1',
+            title: 'Step 1',
+            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+            multiPage: {
+                page: 'first-page.html',
+            },
+        },
+        {
+            element: '#step2',
+            title: 'Step 2',
+            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+            multiPage: {
+                page: 'second-page.html',
+            },
+        },
+        {
+            element: '#step3',
+            title: 'Step 3',
+            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+            multiPage: {
+                page: 'first-page.html',
+            },
+        },
+    ];
+
+    var guide = GuideChimp(tour);
+
+    // detect that the tour should be continued, and automatically continue the tour with the necessary step
+    guide.continue();
+
+    document.getElementById('startTour').onclick = () => {
+        guide.start();
+    }
 </script>
 ```
 
-## Plugins Development
+_second-page.html_
+```html
+<div id="step2">Second step</div>
 
-You can contribute and create own GuideChimp Plugin to meet various needs; e.g. integrate with other services such as User Surveys, Analytics, Collaboration and many others.
+<script>
+    GuideChimp.extend(guideChimpPluginMultiPage);
 
-Use GuideChimp [plugin boilerplate](https://github.com/Labs64/GuideChimp/tree/master/plugins/boilerplate) as a starting point for your plugin development.
+     var tour = [
+        {
+            element: '#step1',
+            title: 'Step 1',
+            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+            multiPage: {
+                page: 'first-page.html',
+            },
+        },
+        {
+            element: '#step2',
+            title: 'Step 2',
+            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+            multiPage: {
+                page: 'second-page.html',
+            },
+        },
+        {
+            element: '#step3',
+            title: 'Step 3',
+            description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+            multiPage: {
+                page: 'first-page.html',
+            },
+        },
+    ];
+
+    var guide = GuideChimp(tour);
+
+    // detect that the tour should be continued, and automatically continue the tour with the necessary step
+    guide.continue();
+</script>
+```
+
+## RemoveAttribution
+Remove "Made with GuideChimp" attribution.
+
+```javascript
+import GuideChimp from 'guidechimp';
+import removeAttribution from 'guidechimp/dist/plugins/removeAttribution';
+
+GuideChimp.extend(removeAttribution);
+```
