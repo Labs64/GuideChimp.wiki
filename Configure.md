@@ -1,3 +1,15 @@
+**Table of Contents**
+
+* [Initialize](#initialize)
+* [Options](#options)
+* [Methods](#methods)
+* [Events](#events)
+* [Step Definition](#step-definition)
+* [Plugins](#plugins)
+* [Styling](#styling)
+
+***
+
 ## Initialize
 ```javascript
 var guideChimp = new GuideChimp(tour);
