@@ -143,7 +143,7 @@ guideChimp.start();
 
 ## Plugins
 
-GuideChimp can be extended using built-in and third-party plugins.
+GuideChimp can be extended using [Built-In](https://github.com/Labs64/GuideChimp/wiki/Plugins#build-in-plugins) and [Third-Party](https://github.com/Labs64/GuideChimp/wiki/Plugins#third-party-plugins) plugins.
 
 You can enable multiple plugins based on your needs.
 
