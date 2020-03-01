@@ -1,10 +1,8 @@
-GuideChimp can be extended using out-of-the-box and third-party plugins.
+GuideChimp can be extended using built-in and third-party plugins.
+You can enable multiple plugins based on your needs.
 
-By default, GuideChimp comes with core code only and no installed plugins. 
+## Enable Plugin as ES6 Module
 
-You can load multiple plugins based on your need.
-
-## Loading plugins as ES6 module
 ```javascript
 // core
 import GuideChimp from 'guidechimp';
@@ -14,22 +12,23 @@ import multiPage from 'guidechimp/dist/plugins/multiPage';
 import removeAttribution from 'guidechimp/dist/plugins/removeAttribution';
 // ...
 
-// use plugins
+// enable plugins
 GuideChimp.extend(multiPage);
 GuideChimp.extend(removeAttribution);
-``` 
-## Loading plugins in the browser
 ```
-<script src="path/to/guidechimp/dist/guidechimp.min.js"></script>
-<script src="path/to/guidechimp/dist/plugins/multiPage.js"></script>
-<script src="path/to/guidechimp/dist/plugins/removeAttribution.js"></script>
 
-<!-- Load plugin as guideChimpPlugin{PluginName} -->
+## Enable Plugin as HTML Dependency
+
+```html
+<script src="guidechimp/dist/guidechimp.min.js"></script>
+<script src="guidechimp/dist/plugins/multiPage.js"></script>
+<script src="guidechimp/dist/plugins/removeAttribution.js"></script>
+
+<!-- Enable plugin as guideChimpPlugin{PluginName} -->
 <script>
     GuideChimp.extend(guideChimpPluginMultiPage);
     GuideChimp.extend(guideChimpPluginRemoveAttribution);
 </script>
-
 ```
 
 ##  Customize
