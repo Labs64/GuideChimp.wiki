@@ -2,5 +2,6 @@
   * [[Install|Install]]
   * [[Configure|Configure]]
   * [[Plugins|Plugins]]
+    * [[Plugins Repository|Plugins Repository]]
   * [[Basic Usage]]
     * [[Examples|Examples]]
