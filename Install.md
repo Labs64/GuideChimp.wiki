@@ -1,3 +1,12 @@
+**Table of Contents**
+
+* [Using from a CDN](#1-using-from-a-cdn)
+* [Install as Node.js/npm Module](#2-install-as-nodejsnpm-module)
+* [Install as ES6 Module](#3-install-as-es6-module)
+* [Manual Installation](#4-manual-installation)
+
+***
+
 In order to use GuideChimp, you must include the compiled and minified JavaScript file in your project. There are multiple options for including these pre-compiled files, also known as a distribution, in your website or application.
 
 
