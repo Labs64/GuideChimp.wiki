@@ -155,12 +155,12 @@ import GuideChimp from 'guidechimp';
 
 // plugins
 import multiPage from 'guidechimp/dist/plugins/multiPage';
-import removeAttribution from 'guidechimp/dist/plugins/removeAttribution';
+import googleAnalytics from 'guidechimp/dist/plugins/googleAnalytics';
 // ...
 
 // enable plugins
 GuideChimp.extend(multiPage);
-GuideChimp.extend(removeAttribution);
+GuideChimp.extend(googleAnalytics);
 ```
 
 ### Enable Plugin as HTML Dependency
@@ -168,12 +168,12 @@ GuideChimp.extend(removeAttribution);
 ```html
 <script src="guidechimp/dist/guidechimp.min.js"></script>
 <script src="guidechimp/dist/plugins/multiPage.js"></script>
-<script src="guidechimp/dist/plugins/removeAttribution.js"></script>
+<script src="guidechimp/dist/plugins/googleAnalytics.js"></script>
 
 <!-- Enable plugin as guideChimpPlugin{PluginName} -->
 <script>
     GuideChimp.extend(guideChimpPluginMultiPage);
-    GuideChimp.extend(guideChimpPluginRemoveAttribution);
+    GuideChimp.extend(guideChimpPluginGoogleAnalytics);
 </script>
 ```
 
