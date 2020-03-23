@@ -13,3 +13,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 - [NetLicensing Licensing Models](https://netlicensing.io/licensing-models/?guidechimp=on&tour=licensing-models) - Sample Tour: Licensing Models
 - [NetLicensing Features](https://netlicensing.io/features/?guidechimp=on&tour=features) - Sample Tour: NetLicensing Features
 - [NetLicensing Onboarding](https://ui.netlicensing.io/#/login?cr=ZGVtbzpkZW1v&utm_source=GitHub&utm_medium=website&utm_campaign=GuideChimp_demo&utm_content=demo) - NetLicensing UI: User Onboarding Tour
+
+***
+
+- [Test GuideChimp on your webapp](https://github.com/Labs64/GuideChimp/tree/master/docs/tours) - Apply GuideChimp on any website
