@@ -16,4 +16,4 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 
 ***
 
-- [Test GuideChimp on your webapp](https://github.com/Labs64/GuideChimp/tree/master/docs/tours) - Apply GuideChimp on any website
+- [Test GuideChimp on your webapp](https://github.com/Labs64/GuideChimp/tree/master/docs/tours) - Apply GuideChimp on any website right away with almost no effort
