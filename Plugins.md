@@ -1,11 +1,12 @@
 ## Build-In Plugins
 
 ### Open Source
-* [multiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages
-* [googleAnalytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics
+* [multiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages.
+* [googleAnalytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
+* [triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Trigger GuideChimp events such as "next", "previous", "stop" or your custom events upon HTML DOM elements change.
 
 ### Commercial
-* [removeAttribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - remove _"Made with GuideChimp"_ attribution
+* [removeAttribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - remove _"Made with GuideChimp"_ attribution.
 
 ## Third-Party Plugins
 * [CONTRIBUTE](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins-development)
