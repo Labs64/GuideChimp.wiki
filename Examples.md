@@ -6,6 +6,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Basic Usage (HTML)** - https://codepen.io/netlicensing/full/RwPwRNw
 * **Single Step / PopUp** - https://codepen.io/netlicensing/full/vYOLGbW
 * **Embedded Video** - https://codepen.io/netlicensing/full/vYOLGbW
+* **Triggers plugin** - https://codepen.io/netlicensing/full/PoPawdv
 
 ***
 
