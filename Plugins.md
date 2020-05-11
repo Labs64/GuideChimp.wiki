@@ -6,7 +6,7 @@
 * [triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 
 ### Commercial
-* [removeAttribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - remove _"Made with GuideChimp"_ attribution.
+* [removeAttribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
 
 ## Third-Party Plugins
 * [CONTRIBUTE](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins-development)
