@@ -12,7 +12,7 @@
 
 ## Initialize
 ```javascript
-var guideChimp = new GuideChimp(tour);
+var guideChimp = GuideChimp(tour);
 ```
 * `tour`: The name of the tour if HTML configuration being used or tour JavaScript object.
 
@@ -21,7 +21,7 @@ var guideChimp = new GuideChimp(tour);
 Options can be used to control GuideChimp behaviour and look-and-feel.
 
 ```javascript
-var guideChimp = new GuideChimp(tour, options);
+var guideChimp = GuideChimp(tour, options);
 ```
 
 * `position`: Define the position of the tour steps (_top, bottom, right_ or _left_) _(default: 'top')_
