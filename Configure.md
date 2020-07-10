@@ -97,7 +97,7 @@ In case the same HTML element being used in the multiple tours, you can define t
 
 ```javascript
 // js
-var guideChimp = new GuideChimp('tour');
+var guideChimp = GuideChimp('tour');
 ```
 
 ### JavaScript Object
@@ -137,7 +137,7 @@ var tour = [
         ]
     },
 ];
-var guideChimp = new GuideChimp(tour);
+var guideChimp = GuideChimp(tour);
 guideChimp.start();
 ```
 
