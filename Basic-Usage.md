@@ -1,6 +1,6 @@
 ## Basic Usage (HTML)
 ```javascript
-const guideChimp = new GuideChimp('mytour');
+const guideChimp = GuideChimp('mytour');
 guideChimp.start();
 ```
 
@@ -18,7 +18,7 @@ _See it in action - https://codepen.io/netlicensing/full/RwPwRNw_
 ```html
 <script>
 // init GuideChimp
-var guideChimp = new GuideChimp([{
+var guideChimp = GuideChimp([{
     element: '#step1',
     title: 'Step 1',
     description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
