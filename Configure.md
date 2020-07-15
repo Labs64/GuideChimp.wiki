@@ -154,7 +154,7 @@ You can enable multiple plugins based on your needs.
 import GuideChimp from 'guidechimp';
 
 // plugins
-import multiPage from 'guidechimp/dist/plugins/beacons';
+import beacons from 'guidechimp/dist/plugins/beacons';
 import multiPage from 'guidechimp/dist/plugins/multiPage';
 import googleAnalytics from 'guidechimp/dist/plugins/googleAnalytics';
 import triggers from 'guidechimp/dist/plugins/triggers';
