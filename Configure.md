@@ -154,12 +154,14 @@ You can enable multiple plugins based on your needs.
 import GuideChimp from 'guidechimp';
 
 // plugins
+import multiPage from 'guidechimp/dist/plugins/beacons';
 import multiPage from 'guidechimp/dist/plugins/multiPage';
 import googleAnalytics from 'guidechimp/dist/plugins/googleAnalytics';
 import triggers from 'guidechimp/dist/plugins/triggers';
 // ...
 
 // enable plugins
+GuideChimp.extend(beacons);
 GuideChimp.extend(multiPage);
 GuideChimp.extend(googleAnalytics);
 GuideChimp.extend(triggers);
@@ -169,12 +171,14 @@ GuideChimp.extend(triggers);
 
 ```html
 <script src="guidechimp/dist/guidechimp.min.js"></script>
+<script src="guidechimp/dist/plugins/beacons.js"></script>
 <script src="guidechimp/dist/plugins/multiPage.js"></script>
 <script src="guidechimp/dist/plugins/googleAnalytics.js"></script>
 <script src="guidechimp/dist/plugins/triggers.js"></script>
 
 <!-- Enable plugin as guideChimpPlugin{PluginName} -->
 <script>
+    GuideChimp.extend(guideChimpPluginBeacons);
     GuideChimp.extend(guideChimpPluginMultiPage);
     GuideChimp.extend(guideChimpPluginGoogleAnalytics);
     GuideChimp.extend(guideChimpPluginTriggers);
