@@ -8,7 +8,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Embedded Video** - https://codepen.io/netlicensing/full/vYOLGbW
 * **Triggers plugin** - https://codepen.io/netlicensing/full/PoPawdv ([source](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers))
 * **Beacons** - https://codepen.io/netlicensing/full/gOPdjwG
-* **Internationalization** - _TBD_
+* **Internationalization / i18n** - https://codepen.io/netlicensing/full/VweVPMa
 * **Branching** - https://codepen.io/netlicensing/full/VweEjzm
 
 ***
