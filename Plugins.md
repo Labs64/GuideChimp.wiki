@@ -3,6 +3,7 @@
 ### Open Source
 * [beacons](https://github.com/Labs64/GuideChimp/tree/master/plugins/beacons) - Add beacons/hotspots/hints to any element on a website.
 * [multiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages.
+* [vueRouter](https://github.com/Labs64/GuideChimp/tree/master/plugins/vueRouter) - Use "vue-router" to display the tour on different Vue.js routes.
 * [googleAnalytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
 * [triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 
