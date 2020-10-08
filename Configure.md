@@ -53,6 +53,14 @@ var guideChimp = GuideChimp(tour, options);
 * `onStop`: Called when the tour is stopped
 * `onComplete`: Called when the tour is completed
 
+#### Example
+
+```javascript
+guideChimp.on('onBeforeChange/onAfterChange', (to, from)=>{});
+
+guideChimp.on('onStart/onStop/onComplete'=>{});
+```
+
 ## Step Definition
 
 You can define steps in two different ways ([HTML Attributes](#html-attributes) or [JavaScript Object](#javascript-object)):
