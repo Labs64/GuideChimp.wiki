@@ -58,7 +58,7 @@ var guideChimp = GuideChimp(tour, options);
 ```javascript
 guideChimp.on('onBeforeChange/onAfterChange', (to, from)=>{});
 
-guideChimp.on('onStart/onStop/onComplete'=>{});
+guideChimp.on('onStart/onStop/onComplete', {});
 ```
 
 ## Step Definition
