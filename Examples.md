@@ -11,6 +11,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Beacons** - https://codepen.io/netlicensing/full/gOPdjwG
 * **Internationalization / i18n** - https://codepen.io/netlicensing/full/VweVPMa
 * **Branching** - https://codepen.io/netlicensing/full/VweEjzm
+* **Blurred Overlay** - https://codepen.io/netlicensing/full/pobRyEO
 
 ***
 
