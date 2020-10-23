@@ -6,7 +6,7 @@
 * [vueRouter](https://github.com/Labs64/GuideChimp/tree/master/plugins/vueRouter) - Use "vue-router" to display the tour on different Vue.js routes.
 * [googleAnalytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
 * [triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
-* [Blurred Overlay](https://github.com/Labs64/GuideChimp/blob/master/plugins/blurredOverlay - ...
+* [Blurred Overlay](https://github.com/Labs64/GuideChimp/blob/master/plugins/blurredOverlay) - Add blurred background effect to the tour overlay.
 
 ### Commercial
 * [removeAttribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
