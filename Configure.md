@@ -31,6 +31,8 @@ var guideChimp = GuideChimp(tour, options);
 * `showPagination`: Show pagination _(default: true)_
 * `showProgressbar`: Show progress bar _(default: true)_
 * `interaction`: Allow interaction with the highlighted components _(default: true)_
+* `padding`: Padding between highlighted element and tooltip _(default: 10)_
+* `scrollPadding`: Padding between top screen border and highlighted element _(default: 10)_
 
 ## Methods
 
