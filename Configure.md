@@ -54,6 +54,8 @@ var guideChimp = GuideChimp(tour, options);
 * `onAfterChange`: Called after the step change
 * `onStop`: Called when the tour is stopped
 * `onComplete`: Called when the tour is completed
+* `onPrevious`: Called before the tour returns to the previous step
+* `onNext`: Called before the tour move to the next step
 
 #### Example
 
