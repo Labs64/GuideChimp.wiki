@@ -12,6 +12,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Internationalization / i18n** - https://codepen.io/netlicensing/full/VweVPMa
 * **Branching** - https://codepen.io/netlicensing/full/VweEjzm
 * **Blurred Overlay** - https://codepen.io/netlicensing/full/pobRyEO
+* **Embedded Microsoft Forms Survey** - https://codepen.io/netlicensing/full/wvWEmpq
 
 ***
 
