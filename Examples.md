@@ -28,4 +28,4 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 
 ***
 
-- [GuideChimp Chrome Extension](https://chrome.google.com/webstore/detail/guidechimp-chrome-extensi/afecedbgkfoijeligfjflidfddndnjng) - Enable GuideChimp on any [webapp or website](https://github.com/Labs64/GuideChimp/tree/master/docs/guidechimp/tours) right away with almost no effort by installing 
+- [GuideChimp Chrome Extension](https://chrome.google.com/webstore/detail/guidechimp-chrome-extensi/afecedbgkfoijeligfjflidfddndnjng) - Enable GuideChimp on any webapp or website right away with almost no effort by defining [public tour specification](https://github.com/Labs64/GuideChimp/tree/master/docs/guidechimp/tours).
