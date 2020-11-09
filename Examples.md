@@ -13,6 +13,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Branching** - https://codepen.io/netlicensing/full/VweEjzm
 * **Blurred Overlay** - https://codepen.io/netlicensing/full/pobRyEO
 * **Embedded Microsoft Forms Survey** - https://codepen.io/netlicensing/full/wvWEmpq
+* **Steps navigation using `onAfterChange()`** - https://codepen.io/netlicensing/full/rNLqyRx
 
 ***
 
