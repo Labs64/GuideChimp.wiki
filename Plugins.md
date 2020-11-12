@@ -8,6 +8,7 @@
 * [Triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 * [Blurred Overlay](https://github.com/Labs64/GuideChimp/blob/master/plugins/blurredOverlay) - Add blurred background effect to the tour overlay.
 * [Lazy-loading](https://github.com/Labs64/GuideChimp/tree/master/plugins/lazyLoading) - Wait for lazy-loaded or delayed elements on the page before showing related tour step.
+* [Placeholders](https://github.com/Labs64/GuideChimp/tree/master/plugins/placeholders) - Use dynamic placeholders in the tour definition.
 
 ### Commercial
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
