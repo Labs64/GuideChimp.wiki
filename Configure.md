@@ -197,7 +197,7 @@ GuideChimp.extend(lazyLoading);
     GuideChimp.extend(guideChimpPluginMultiPage);
     GuideChimp.extend(guideChimpPluginGoogleAnalytics);
     GuideChimp.extend(guideChimpPluginTriggers);
-    GuideChimp.extend(guideChimpLazyLoading);
+    GuideChimp.extend(guideChimpPluginLazyLoading);
 </script>
 ```
 
