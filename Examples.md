@@ -13,7 +13,8 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Branching** - https://codepen.io/netlicensing/full/VweEjzm
 * **Blurred Overlay** - https://codepen.io/netlicensing/full/pobRyEO
 * **Embedded Microsoft Forms Survey** - https://codepen.io/netlicensing/full/wvWEmpq
-* **Lazy-loading** - https://codepen.io/netlicensing/full/yLJRbeY
+* **Lazy-loading (plugin)** - https://codepen.io/netlicensing/full/PozXbPR
+* **Lazy-loading (`onBeforeChange()`)** - https://codepen.io/netlicensing/full/yLJRbeY
 * **Steps navigation using `onAfterChange()`** - https://codepen.io/netlicensing/full/rNLqyRx
 * **Start tour at the given step ID** - https://codepen.io/netlicensing/full/vYKVmKa
 
