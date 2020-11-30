@@ -116,7 +116,7 @@ var guideChimp = GuideChimp('tour');
 
 Following options can be used to configure tour via JavaScript:
 
-* `element`: Query selector string or HTML element; if not defined, the tooltip will be centred on the screen. [Verify selector](https://gist.github.com/r-brown/e0d4fde1e14e792b4ec155b0f6f06e7a)
+* `element`: Query selector string or HTML element; if not defined, the tooltip will be centred on the screen; see also [How to verify CSS selector](https://netlicensing.io/blog/2020/10/12/validate-css-selectors/)
 * `step`: Step number _(optional)_
 * `title`: Tour step title
 * `description`: Tour Step description
@@ -210,7 +210,7 @@ Use GuideChimp [plugin boilerplate](https://github.com/Labs64/GuideChimp/tree/ma
 
 ## Styling
 
-You can override GuideChimp [styles](https://github.com/Labs64/GuideChimp/blob/master/src/assets/scss/imports/_base.scss) and define your individual Look and Feel for the visual elements.
+You can override GuideChimp [styles](https://github.com/Labs64/GuideChimp/blob/master/src/assets/imports/_base.scss) and define your individual Look and Feel for the visual elements.
 
 #### Example
 
