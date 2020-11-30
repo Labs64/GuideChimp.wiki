@@ -13,7 +13,7 @@
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
 * [Triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 before showing related tour step.
-* [IFrames](https://github.com/Labs64/GuideChimp/tree/master/plugins) - *TODO*
+* *(work-in-progress)* [IFrames](https://github.com/Labs64/GuideChimp/tree/master/plugins) - IFrames support.
 
 ## Third-Party Plugins
 * [CONTRIBUTE](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins-development)
