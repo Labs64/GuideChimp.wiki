@@ -7,12 +7,12 @@
 ### Commercial
 * [Beacons](https://github.com/Labs64/GuideChimp/tree/master/plugins/beacons) - Add beacons/hotspots/hints to any element on a website.
 * [Google Analytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
-* [Lazy-loading](https://github.com/Labs64/GuideChimp/tree/master/plugins/lazyLoading) - Wait for lazy-loaded or delayed elements on the page * [MultiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages.
+* [Lazy-loading](https://github.com/Labs64/GuideChimp/tree/master/plugins/lazyLoading) - Wait for lazy-loaded or delayed elements on the page.
+* [MultiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages.
 * [Placeholders](https://github.com/Labs64/GuideChimp/tree/master/plugins/placeholders) - Use dynamic placeholders in the tour definition.
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
 * [Triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 before showing related tour step.
-
 * [IFrames](https://github.com/Labs64/GuideChimp/tree/master/plugins) - *TODO*
 
 ## Third-Party Plugins
