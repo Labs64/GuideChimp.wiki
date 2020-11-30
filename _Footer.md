@@ -1,1 +1,1 @@
-[GuideChimp](https://github.com/Labs64/GuideChimp) | [Documentation](Home) | [Examples](Examples) | [Labs64 NetLicensing](https://netlicensing.io)
+[Website](https://www.labs64.com/guidechimp/) | [Documentation](Home) | [Plugins](Plugins) | [Examples](Examples) | [Labs64 NetLicensing](https://netlicensing.io)
