@@ -8,12 +8,12 @@
 
 ### Commercial
 * [Google Analytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
+* *(work-in-progress)* [IFrames](https://github.com/Labs64/GuideChimp/tree/master/plugins) - IFrames support.
 * [MultiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages.
 * [Placeholders](https://github.com/Labs64/GuideChimp/tree/master/plugins/placeholders) - Use dynamic placeholders in the tour definition.
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
 * [Triggers](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 before showing related tour step.
-* *(work-in-progress)* [IFrames](https://github.com/Labs64/GuideChimp/tree/master/plugins) - IFrames support.
 
 ## Third-Party Plugins
 * [CONTRIBUTE](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins-development)
