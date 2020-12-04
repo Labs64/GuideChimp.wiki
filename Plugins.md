@@ -4,7 +4,7 @@
 * [Beacons](https://github.com/Labs64/GuideChimp/wiki/Beacons-plugin) - Add beacons/hotspots/hints to any element on a website.
 * [Blurred Overlay](https://github.com/Labs64/GuideChimp/wiki/Blurred-Overlay-plugin) - Add blurred background effect to the tour overlay.
 * [Lazy-loading](https://github.com/Labs64/GuideChimp/wiki/Lazy-loading-plugin) - Wait for lazy-loaded or delayed elements on the page.
-* [VueJS Router](https://github.com/Labs64/GuideChimp/tree/master/plugins/vueRouter) - Use "vue-router" to display the tour on different Vue.js routes.
+* [VueJS Router](https://github.com/Labs64/GuideChimp/wiki/VueJS-Router-plugin) - Use "vue-router" to display the tour on different Vue.js routes.
 
 ### Commercial
 * [Google Analytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
