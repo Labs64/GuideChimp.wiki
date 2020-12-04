@@ -7,8 +7,8 @@
 * [VueJS Router](https://github.com/Labs64/GuideChimp/wiki/VueJS-Router-plugin) - Use "vue-router" to display the tour on different Vue.js routes.
 
 ### Commercial
-* [Google Analytics](https://github.com/Labs64/GuideChimp/tree/master/plugins/googleAnalytics) - Track tour events with Google Analytics.
-* *(work-in-progress)* [IFrames](https://github.com/Labs64/GuideChimp/tree/master/plugins) - IFrames support.
+* [Google Analytics](https://github.com/Labs64/GuideChimp/wiki/Google-Analytics-plugin) - Track tour events with Google Analytics.
+* [IFrames](https://github.com/Labs64/GuideChimp/wiki/IFrames-plugin) - IFrames support.
 * [MultiPage](https://github.com/Labs64/GuideChimp/tree/master/plugins/multiPage) - Use guided tour accross the pages.
 * [Placeholders](https://github.com/Labs64/GuideChimp/tree/master/plugins/placeholders) - Use dynamic placeholders in the tour definition.
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/tree/master/plugins/removeAttribution) - Remove _"Made with GuideChimp"_ attribution.
