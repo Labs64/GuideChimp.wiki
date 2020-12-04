@@ -1,7 +1,7 @@
 ## Build-In Plugins
 
 ### Open Source
-* [Beacons](https://github.com/Labs64/GuideChimp/tree/master/plugins/beacons) - Add beacons/hotspots/hints to any element on a website.
+* [Beacons](https://github.com/Labs64/GuideChimp/wiki/Beacons) - Add beacons/hotspots/hints to any element on a website.
 * [Blurred Overlay](https://github.com/Labs64/GuideChimp/blob/master/plugins/blurredOverlay) - Add blurred background effect to the tour overlay.
 * [Lazy-loading](https://github.com/Labs64/GuideChimp/tree/master/plugins/lazyLoading) - Wait for lazy-loaded or delayed elements on the page.
 * [VueJS Router](https://github.com/Labs64/GuideChimp/tree/master/plugins/vueRouter) - Use "vue-router" to display the tour on different Vue.js routes.
