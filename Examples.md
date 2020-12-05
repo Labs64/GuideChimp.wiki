@@ -17,6 +17,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Lazy-loading (`onBeforeChange()`)** - https://codepen.io/netlicensing/full/yLJRbeY
 * **Steps navigation using `onAfterChange()`** - https://codepen.io/netlicensing/full/rNLqyRx
 * **Start tour at the given step ID** - https://codepen.io/netlicensing/full/vYKVmKa
+* **Placeholders** - https://codepen.io/netlicensing/full/GRqPxrL
 
 ***
 
