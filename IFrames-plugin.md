@@ -1,20 +1,20 @@
 ## *(work-in-progress)* IFrames support
 
-*TODO*
-
-Provides support for Guidechimp to work with elements in iframes
+Search and highlight elements in the IFrames.
 
 ### Use Cases
 
-- Highlighting elements in iFrame
+- Highlighting elements in IFrames
+- Support nested IFrames
 
 ### Installation
 
 Please refer to the plugins' installation and configuration Wiki [page](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins).
 
 ### How To Use
-To highlight an element in an iframe, you need to specify an array of the iframe's parent elements 
-(selectors or HTMLElements) while maintaining the nesting order of the iframe.
+
+To highlight an element in an IFrame, you need to specify an array of the IFrame's parent elements (selectors or HTML elements).
+Multiple IFrames definitions need to be provided in the "nested" order.
 
 ```html
 <body>
@@ -25,10 +25,8 @@ To highlight an element in an iframe, you need to specify an array of the iframe
             </iframe>
         </iframe>
     </iframe>
-
 </body>
 ```
-
 
 ```javascript
 GuideChimp.extend(guideChimpPluginIFrames);
