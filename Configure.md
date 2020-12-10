@@ -33,6 +33,7 @@ var guideChimp = GuideChimp(tour, options);
 * `interaction`: Allow interaction with the highlighted components _(default: true)_
 * `padding`: Padding between highlighted element and tooltip _(default: 10)_
 * `scrollPadding`: Padding between top screen border and highlighted element _(default: 10)_
+* `scrollBehavior`: Property that determines the scrolling behavior to the highlighted element _(default: auto)_
 
 ## Methods
 
