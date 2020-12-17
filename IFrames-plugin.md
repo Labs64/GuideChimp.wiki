@@ -11,6 +11,11 @@ Search and highlight elements in the IFrames.
 
 Please refer to the plugins' installation and configuration Wiki [page](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins).
 
+```html
+<script src="https://cdn.jsdelivr.net/npm/guidechimp@2/dist/plugins/iFrames.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/guidechimp@2/dist/plugins/iFrames.css">
+```
+
 ### How To Use
 
 To highlight an element in an IFrame, you need to specify an array of the IFrame's parent elements (selectors or HTML elements).
