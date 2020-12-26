@@ -1,6 +1,6 @@
 ## IFrames support
 
-Search and highlight elements in the IFrames.
+IFrames plugin supports highlighting elements in the HTML IFrames.
 
 ### Use Cases
 
