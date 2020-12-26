@@ -48,4 +48,4 @@ guide.start();
 
 ### Examples
 
-- IFrames plugin example at CodePen - https://codepen.io/netlicensing/full/RwGjxLB
+- IFrames plugin example at io.labs64.com - https://io.labs64.com/guidechimp-iframe-plugin/
