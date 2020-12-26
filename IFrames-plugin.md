@@ -1,4 +1,4 @@
-## *(work-in-progress)* IFrames support
+## IFrames support
 
 Search and highlight elements in the IFrames.
 
@@ -45,3 +45,7 @@ var tour = [{
 var guide  = GuideChimp(tour);
 guide.start();
 ```
+
+### Examples
+
+- IFrames plugin example at CodePen - https://codepen.io/netlicensing/full/RwGjxLB
