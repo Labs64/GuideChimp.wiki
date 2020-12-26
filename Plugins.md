@@ -8,7 +8,7 @@
 
 ### Commercial
 * [Google Analytics](https://github.com/Labs64/GuideChimp/wiki/Google-Analytics-plugin) - Track tour events with Google Analytics.
-* [IFrames](https://github.com/Labs64/GuideChimp/wiki/IFrames-plugin) - IFrames support.
+* [IFrames](https://github.com/Labs64/GuideChimp/wiki/IFrames-plugin) - Highlight elements in the (nested) IFrames.
 * [MultiPage](https://github.com/Labs64/GuideChimp/wiki/MultiPage-plugin) - Define and navigate between the pages for single tour steps.
 * [Placeholders](https://github.com/Labs64/GuideChimp/wiki/Placeholders-plugin) - Use dynamic placeholders in the tour definition.
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/wiki/Remove-Attribution-plugin) - Remove _"Made with GuideChimp"_ attribution.
