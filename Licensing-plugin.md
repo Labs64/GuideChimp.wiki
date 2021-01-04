@@ -24,3 +24,12 @@ GuideChimp.extend(guideChimpPluginLicensing, { id: "CUSTOMER-NUMBER" });
 ```
 
 Please [contact us](https://www.labs64.com/contact/) in the case you cannot find your customer number by providing a valid email address used for plan acquisition.
+
+### Trials
+
+Don't have a commercial plan and want to test commercial plugin functionality?!
+
+Please follow these instructions:
+- register for a free *"Open Source"* account [here](https://go.netlicensing.io/shop/v2/?packagetoken=0448250a-ef3a-4cbd-a031-98deeaa65111)
+- [contact us](https://www.labs64.com/contact/) and provide your assigned customer number and plugin name(-s) you want to test
+- we'll assign needed plugin licenses for your customer account (trial length: 7 days)
