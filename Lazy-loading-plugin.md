@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Open%20Source-green.svg)
+
 Wait for lazy-loaded or delayed elements on the page before showing related tour step.
 
 ### Use Cases
