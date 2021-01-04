@@ -1,4 +1,4 @@
-## IFrames support
+![License](https://img.shields.io/badge/License-Commercial-yellow.svg)
 
 IFrames plugin supports highlighting elements in the HTML IFrames.
 
