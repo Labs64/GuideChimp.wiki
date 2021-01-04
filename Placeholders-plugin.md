@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Commercial-yellow.svg)
+
 Use dynamic placeholders in the tour definition.
 
 ### Use Cases
