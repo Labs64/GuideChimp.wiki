@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Open%20Source-green.svg)
+
 ### Use Cases
 
 - Add blurred background effect to the tour overlay 
