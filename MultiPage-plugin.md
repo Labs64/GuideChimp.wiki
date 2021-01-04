@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Commercial-yellow.svg)
+
 This plugin allows guided tour usage across multiple pages.
 
 MultiPage plugin adds a new `.continue()` method, which automatically starts the tour in case it needs to be continued.
