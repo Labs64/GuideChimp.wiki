@@ -16,6 +16,9 @@ Please refer to the plugins' installation and configuration Wiki [page](https://
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/guidechimp@2/dist/plugins/iFrames.css">
 ```
 
+**Note:**
+Commercial GuideChimp plugins require a [valid customer account](https://www.labs64.com/guidechimp/#guidechimp-licensing) with the assigned plan and [additional configuration](https://github.com/Labs64/GuideChimp/wiki/Licensing-plugin), which will be used to validate the availability of particular GuideChimp functions or plugins for the given customer account.
+
 ### How To Use
 
 To highlight an element in an IFrame, you need to specify an array of the IFrame's parent elements (selectors or HTML elements).
