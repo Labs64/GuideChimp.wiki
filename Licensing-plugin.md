@@ -7,7 +7,7 @@ Commercial GuideChimp plugins require a [valid customer account](https://www.lab
 Please refer to the plugins' installation and configuration Wiki [page](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins).
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/guidechimp@3/dist/plugins/licensing.js">
+<script src="https://cdn.jsdelivr.net/npm/guidechimp@3/dist/plugins/licensing.js"></script>
 ```
 
 ### How To Use
