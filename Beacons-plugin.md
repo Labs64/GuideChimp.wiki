@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Open%20Source-green.svg)
+
 <img src="https://github.com/Labs64/GuideChimp/blob/master/plugins/beacons/guidechimp-beacons.gif" alt="GuideChimp Beacons"/>
 
 This plugin allows you to add *Beacons 🟠 Hotspots 🟠 Hints* to any element on the web page.
