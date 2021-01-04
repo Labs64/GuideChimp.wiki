@@ -14,6 +14,8 @@ Please refer to the plugins' installation and configuration Wiki [page](https://
 
 ### How To Use
 
+Add Licensing plugin configuration before other commercial plugins and configure this by providing a valid `customer number`.
+
 ```javascript
-GuideChimp.extend(guideChimpPluginLicensing, { id: "guidechimp-demo@labs64.com" });
+GuideChimp.extend(guideChimpPluginLicensing, { id: "CUSTOMER-NUMBER" });
 ```
