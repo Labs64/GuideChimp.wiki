@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Commercial-yellow.svg)
+
 Remove _"Made with GuideChimp"_ attribution.
 
 ### Use Cases
