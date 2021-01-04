@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Commercial-yellow.svg)
+
 This plugin allows you to trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 
 You can set up triggers globally and for each step individually.
