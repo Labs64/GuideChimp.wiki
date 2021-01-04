@@ -7,6 +7,7 @@
 * [VueJS Router](https://github.com/Labs64/GuideChimp/wiki/VueJS-Router-plugin) - Use "vue-router" to display the tour on different Vue.js routes.
 
 ### Commercial
+* [Licensing](https://github.com/Labs64/GuideChimp/wiki/Licensing-plugin) - Licensing plugin.
 * [Google Analytics](https://github.com/Labs64/GuideChimp/wiki/Google-Analytics-plugin) - Track tour events with Google Analytics.
 * [IFrames](https://github.com/Labs64/GuideChimp/wiki/IFrames-plugin) - Highlight elements in the (nested) IFrames.
 * [MultiPage](https://github.com/Labs64/GuideChimp/wiki/MultiPage-plugin) - Define and navigate between the pages for single tour steps.
