@@ -9,6 +9,7 @@
 
 ### Commercial
 
+* [Licensing](https://github.com/Labs64/GuideChimp/wiki/Licensing-plugin) - Validate the availability of particular GuideChimp functions or plugins for the given customer account.
 * [Google Analytics](https://github.com/Labs64/GuideChimp/wiki/Google-Analytics-plugin) - Track tour events with Google Analytics.
 * [IFrames](https://github.com/Labs64/GuideChimp/wiki/IFrames-plugin) - Highlight elements in the (nested) IFrames.
 * [MultiPage](https://github.com/Labs64/GuideChimp/wiki/MultiPage-plugin) - Define and navigate between the pages for single tour steps.
