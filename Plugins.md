@@ -7,7 +7,6 @@
 * [VueJS Router](https://github.com/Labs64/GuideChimp/wiki/VueJS-Router-plugin) - Use "vue-router" to display the tour on different Vue.js routes.
 
 ### Commercial
-* [Licensing](https://github.com/Labs64/GuideChimp/wiki/Licensing-plugin) - Licensing plugin.
 * [Google Analytics](https://github.com/Labs64/GuideChimp/wiki/Google-Analytics-plugin) - Track tour events with Google Analytics.
 * [IFrames](https://github.com/Labs64/GuideChimp/wiki/IFrames-plugin) - Highlight elements in the (nested) IFrames.
 * [MultiPage](https://github.com/Labs64/GuideChimp/wiki/MultiPage-plugin) - Define and navigate between the pages for single tour steps.
@@ -15,6 +14,9 @@
 * [Remove Attribution](https://github.com/Labs64/GuideChimp/wiki/Remove-Attribution-plugin) - Remove _"Made with GuideChimp"_ attribution.
 * [Triggers](https://github.com/Labs64/GuideChimp/wiki/Triggers-plugin) - Interact seamlessly with your application - trigger GuideChimp events such as `"next"`, `"previous"`, `"stop"` or your custom events upon HTML DOM elements events.
 before showing related tour step.
+
+#### Licensing
+Commercial GuideChimp plugins require a [https://www.labs64.com/guidechimp/#guidechimp-licensing](valid customer account) with the assigned plan and [additional configuration](https://github.com/Labs64/GuideChimp/wiki/Licensing-plugin), which will be used to validate the availability of particular GuideChimp functions or plugins for the given customer account.
 
 ## Third-Party Plugins
 
