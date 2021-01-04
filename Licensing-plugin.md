@@ -19,6 +19,8 @@ Customer number format: `Ixxxxxxxx`
 
 ```javascript
 GuideChimp.extend(guideChimpPluginLicensing, { id: "CUSTOMER-NUMBER" });
+...
+GuideChimp.extend(guideChimpPlugin[NAME]);
 ```
 
 Please [contact us](https://www.labs64.com/contact/) in the case you cannot find your customer number by providing a valid email address used for plan acquisition.
