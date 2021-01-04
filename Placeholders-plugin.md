@@ -9,6 +9,9 @@ Use dynamic placeholders in the tour definition.
 
 Please refer to the plugins' installation and configuration Wiki [page](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins).
 
+**Note:**
+Commercial GuideChimp plugins require a [valid customer account](https://www.labs64.com/guidechimp/#guidechimp-licensing) with the assigned plan and [additional configuration](https://github.com/Labs64/GuideChimp/wiki/Licensing-plugin), which will be used to validate the availability of particular GuideChimp functions or plugins for the given customer account.
+
 ### Options
 
 - `template` (string): redefine placeholder template, in case the standard template conflicts with other libraries or frameworks
