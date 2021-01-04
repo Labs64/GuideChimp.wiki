@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-Open%20Source-green.svg)
+
 This plugin allows you to use "vue-router" to display the tour on different [Vue.js](https://vuejs.org) routes.
 
 ### Use Cases
