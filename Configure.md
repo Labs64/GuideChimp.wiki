@@ -176,7 +176,7 @@ import lazyLoading from 'guidechimp/dist/plugins/lazyLoading';
 // ...
 
 // enable plugins
-GuideChimp.extend(licensing);
+GuideChimp.extend(licensing, { id: %CUSTOMER_NUMBER% });
 GuideChimp.extend(beacons);
 GuideChimp.extend(multiPage);
 GuideChimp.extend(googleAnalytics);
