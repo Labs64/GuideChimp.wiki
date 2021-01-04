@@ -11,9 +11,12 @@ IFrames plugin supports highlighting elements in the HTML IFrames.
 
 Please refer to the plugins' installation and configuration Wiki [page](https://github.com/Labs64/GuideChimp/wiki/Configure#plugins).
 
+**Note:**
+
+CSS reference needs to be added to every IFrame being used in the guided tour.
+
 ```html
-<script src="https://cdn.jsdelivr.net/npm/guidechimp@2/dist/plugins/iFrames.js"></script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/guidechimp@2/dist/plugins/iFrames.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/guidechimp@3/dist/plugins/iFrames.css">
 ```
 
 **Note:**
