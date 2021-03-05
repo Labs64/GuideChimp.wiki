@@ -128,6 +128,7 @@ Following options can be used to configure tour via JavaScript:
   * `title`: Button title
   * `class`: Button style class(-es)
   * `onClick`: Listener function called on the element click
+* `scrollPadding`: Override global padding between top screen border and highlighted element
 * `onBeforeChange()`: Listener function called before the step change
 * `onAfterChange()`: Listener function called after the step change
 
