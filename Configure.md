@@ -80,6 +80,7 @@ Use these HTML attributes:
 * `data-guidechimp-description`: Tour step description (HTML supported)
 * `data-guidechimp-position`: Position of the tour steps
 * `data-guidechimp-interaction`: Interact with the highlighted components
+* `data-guidechimp-scrollPadding`: Override global padding between top screen border and highlighted element
 
 In case the same HTML element being used in the multiple tours, you can define tour specific step attributes using the following pattern: `data-guidechimp{-tourname}-title`
 
@@ -103,6 +104,7 @@ In case the same HTML element being used in the multiple tours, you can define t
      data-guidechimp-title="Step title"
      data-guidechimp-tour1-description="Step description"
      data-guidechimp-tour2-description="Step description"
+     data-guidechimp-scrollPadding="100"
      data-guidechimp-position="bottom">  // common for all defined for this element tours
      YOUR-CONTENT-HERE
 </div>
