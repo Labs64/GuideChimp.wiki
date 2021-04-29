@@ -48,6 +48,24 @@ var guideChimp = GuideChimp(tour, options);
 * `stop()`: Stop the tour
 * `on(event, callback)`: Register an event listener for a tour event
 
+Methods *start(), go(), stop(), previous(), next()* support additional context, which will be made available in the corresponding events, such as `onStop()` and similar.
+
+#### Example
+
+```javascript
+guide.stop({ flag: true });
+
+guide.on('onStop', (context) => {
+    const { flag } = context || {};
+
+    if (flag) {
+        // ...
+    } else {
+        // ... 
+    }
+});
+```
+
 ## Events
 
 * `onStart`: Called at the start of the tour
