@@ -18,6 +18,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **Steps navigation using `onAfterChange()`** - https://codepen.io/netlicensing/full/rNLqyRx
 * **Start tour at the given step ID** - https://codepen.io/netlicensing/full/vYKVmKa
 * **Placeholders** - https://codepen.io/netlicensing/full/GRqPxrL
+* **Conditional next step** - https://codepen.io/netlicensing/full/MWpJvpd
 
 ***
 
