@@ -190,8 +190,7 @@ The following data is passed to each template above by default:
 * fromStepIndex - the index of the step from which the transition to the current step was made in the array of steps
 * toStepIndex - the index of the step to which the transition in the array of steps
 * steps - array of steps
-* go  - method to go to a specific step number [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
-* previous- method to go to the previous step [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
-* next - method to go to the next step [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
-* stop - method to stop the tour [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
-
+* [go](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)  - method to go to a specific step number
+* [previous](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)- method to go to the previous step
+* [next](https://github.com/Labs64/GuideChimp/wiki/Configure#methods) - method to go to the next step
+* [stop](https://github.com/Labs64/GuideChimp/wiki/Configure#methods) - method to stop the tour 
