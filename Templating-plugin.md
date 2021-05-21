@@ -164,5 +164,34 @@ In case title is false, it will be rendered to
 ```
 
 ## Templates
-The plugin allows you to modify the following templates: 
+The plugin allows you to modify the following templates:
+
+* tooltip - is a container for other templates 
+* preloader - preloader template that occurs when waiting for asynchronous events 
+* close - tour closing element template 
+* progressbar - progressbar template
+* title - step title template
+* description - step  description template
+* customButtons - template for displaying custom buttons 
+* pagination - pagination template
+* previous - previous arrow template
+* next - next arrow template
+
+### Default data
+The following data is passed to each template above by default:
+* previousStep - definition of the previous step or null in case of the first step
+* currentStep - definition of the current step
+* nextStep - definition of the next step or null in case of the last step
+* fromStep - defenition of the step from which the transition to the current step was made or null in case the tour has just started
+* toStep - defenition of the step to which the transition, in most cases is equal to currentStep
+* previousStepIndex - the index of the previous step in the array of steps 
+* currentStepIndex - the index of the current step in the array of steps 
+* nextStepIndex - the index of the next step in the array of steps 
+* fromStepIndex - the index of the step from which the transition to the current step was made in the array of steps
+* toStepIndex - the index of the step to which the transition in the array of steps
+* steps - array of steps
+* go  - method to go to a specific step number [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
+* previous- method to go to the previous step [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
+* next - method to go to the next step [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
+* stop - method to stop the tour [see more](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
 
