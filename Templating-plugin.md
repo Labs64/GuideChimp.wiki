@@ -13,7 +13,7 @@ Commercial GuideChimp plugins require a [valid customer account](https://www.lab
 ## Templating engine
 GuideChimp template engine has a number of features to help applying arbitrary data to your templates:
 
-* [Nested data and arbitrary Javascript ({{title}})](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)
+* Nested data and arbitrary Javascript ({{title}})
 * Registration of event handlers (@click="next()")
 * Conditional evaluation (if="condition")
 * Looping (for="(step, index) in steps")
