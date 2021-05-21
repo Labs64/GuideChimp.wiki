@@ -21,7 +21,7 @@ GuideChimp template engine has a number of features to help applying arbitrary d
 * Inserting variables containing DOM Element({{document.createElement('div')}})
 * Template tag (<template>)
 
-### Nested data and arbitrary Javascript ({{currentStep.title}})
+### Nested data and arbitrary Javascript ({{title}})
 ```{{...}}``` blocks can be in attribute values and in HTML content.When used in an attribute value, the retrieved data is converted to a string before being added to the DOM. When used in element content, ```{{...}}``` blocks can return either strings or return DOM elements, in which case the DOM element will be added to the tree.
 
 Simple use:
