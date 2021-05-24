@@ -178,7 +178,7 @@ The plugin allows you to modify the following templates:
 * [next](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#next) - next arrow template
 
 **Attention:**
-The templateы should only have one root element.
+The templates should only have one root element.
 
 Examples of incorrect template:
 ```html
@@ -384,3 +384,49 @@ Example:
      class="gc-navigation-next"
      @click="previous({ event: $event })"></div>
 ```
+
+### How to use
+The plugin provides special methods to change default templates:
+
+#### Methods
+* setTmpl(templates) - accepts an object of templates to be merged with the default
+* setTooltipTmpl(tmpl) - set a template for the tooltip 
+* setPreloaderTmpl(tmpl) - set a template for the preloader
+* setCloseTmpl(tmpl)  - set a template for the close
+* setProgressbarTmpl(tmpl) - set a template for the progressbar
+* setTitleTmpl(tmpl) - set a template for the title
+* setDescriptionTmpl(tmpl) - set a template for the description
+* setCustomButtonsTmpl(tmpl) - set a template for the custom buttons
+* setPaginationTmpl(tmpl) - set a template for the pagination
+* setPreviousTmpl(tmpl) - set a template for the previous
+* setNextTmpl(tmpl) - set a template for the next
+
+Example:
+```javascript
+const guide = GuideChimp(tour);
+
+guide.setTmpl({
+   title: '<span class="title">{{ title }}</span>',
+   description: '<span class="description">{{ description}}</span>',
+});
+
+// It is equal
+guide.setTitleTmpl('<span class="title">{{ title }}</span>');
+guide.setDescriptionTmpl('<span class="description">{{ description}}</span>');
+
+```
+
+To set templates globally, use the same methods but only on the ```GuideChimp```object:
+
+```javascript
+GuideChimp.setTmpl({
+   title: '<span class="title">{{ title }}</span>',
+   description: '<span class="description">{{ description}}</span>',
+});
+
+// It is equal
+GuideChimp.setTitleTmpl('<span class="title">{{ title }}</span>');
+GuideChimp.setDescriptionTmpl('<span class="description">{{ description}}</span>');
+``` 
+
+
