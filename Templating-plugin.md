@@ -166,7 +166,7 @@ In case title is false, it will be rendered to
 ## Templates
 The plugin allows you to modify the following templates:
 
-* tooltip - is a container for other templates 
+* [tooltip](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin/_edit#tooltip) - is a container for other templates 
 * preloader - preloader template that occurs when waiting for asynchronous events 
 * close - tour closing element template 
 * progressbar - progressbar template
@@ -178,7 +178,7 @@ The plugin allows you to modify the following templates:
 * next - next arrow template
 
 ### Default data
-The following data is passed to each template above by default:
+The following data is passed to each template above except preloader by default:
 * previousStep - definition of the previous step or null in case of the first step
 * currentStep - definition of the current step
 * nextStep - definition of the next step or null in case of the last step
@@ -194,3 +194,88 @@ The following data is passed to each template above by default:
 * [previous](https://github.com/Labs64/GuideChimp/wiki/Configure#methods)- method to go to the previous step
 * [next](https://github.com/Labs64/GuideChimp/wiki/Configure#methods) - method to go to the next step
 * [stop](https://github.com/Labs64/GuideChimp/wiki/Configure#methods) - method to stop the tour 
+
+### Tooltip
+In addition to the default data, the following variables are available in the template:
+* progressbar - rendered progressbar template
+* title - rendered title template
+* description - rendered description template
+* close - rendered close template
+* customButtons - rendered custom buttons template
+* previous - rendered previous template
+* pagination - rendered pagination template
+* next - rendered next template
+* copyright - rendered attribution template 
+* notification - rendered template for displaying messages appearing in guidechimp
+
+Example: 
+```html
+<div class="gc-tooltip">
+    <div class="gc-tooltip-tail"></div>
+    {{ progressbar }}
+
+    {{ title }}
+    {{ description }}
+    {{ close }}
+
+    {{ customButtons }}
+
+    <div if="previous || pagination || next"
+         class="gc-navigation">
+        {{ previous }}
+        {{ pagination }}
+        {{ next }}
+    </div>
+
+    {{ copyright }}
+
+    {{ notification }}
+</div>
+```
+
+### Preloader
+The preloader appears during the execution of asynchronous events.
+
+Example:
+
+```html
+<div class="gc-preloader"></div>
+```
+
+### Close
+Tour closing template 
+
+Example:
+```html
+<div class="gc-close"
+     @click="stop({ event: $event })"></div>
+```
+
+### CustomButtons
+Template for displaying custom buttons
+
+In addition to the default data, the following variables are available in the template:
+* buttons - array of buttons
+
+Example:
+```html
+<div if="buttons.length"
+     class="gc-custom-buttons">
+    <template for="button in buttons">
+        {{ button }}
+    </template>
+</div>
+```
+
+### Previous
+Template to go to the previous step 
+
+In addition to the default data, the following variables are available in the template:
+* showNavigation - boolean based on whether or not to show navigation
+
+Example:
+```html
+<div if="previousStep && showNavigation"
+     class="gc-navigation-prev"
+     @click="previous({ event: $event })"></div>
+```
