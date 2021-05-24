@@ -177,6 +177,25 @@ The plugin allows you to modify the following templates:
 * [previous](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#previous) - previous arrow template
 * [next](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#next) - next arrow template
 
+**Attention:**
+The templateы should only have one root element.
+
+Examples of incorrect template:
+```html
+<div class="first-element">...</div>
+
+<div class="second-element">...</div>
+```
+
+Examples of correct template:
+```html
+<div class="root-element">
+   <div class="first-element">...</div>
+
+   <div class="second-element">...</div>
+</div>
+```
+
 ### Default data
 The following data is passed to each template above except preloader by default:
 * previousStep - definition of the previous step or null in case of the first step
