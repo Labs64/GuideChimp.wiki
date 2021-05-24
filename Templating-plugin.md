@@ -54,7 +54,7 @@ el.addEventListener('click', ()=>{
 });
 ```
 
-Sometimes you need to pass an event object, it is available in the $event variable
+Sometimes you need to pass an event object, it is available in the $event variable:
 ```html
 <div class="gc-navigation-next"
      @click="next($event)"></div>
@@ -71,7 +71,7 @@ If an element contains an "if" attribute, then its value will be evaluated, and 
      class="gc-title">{{ title }}</div>
 
 ```
-You can also use elseif and else 
+You can also use elseif and else:
 
 ```html
 <div>
@@ -95,13 +95,13 @@ If an element contains a for attribute, then that element will be repeated in th
 </div>
 ```
 
-You can also specify an alias for the index or object key
+You can also specify an alias for the index or object key:
 
 ```html
 <div for="(step, index) in steps"></div>
 ```
 ### Updates the element’s innerHTML with html attribute (html="{{title}}")
-The html attribute inserts its value into the innerHTML 
+The html attribute inserts its value into the innerHTML. 
 
 ```javascript
 const title= '<div>Lorem ipsum</div>'
@@ -109,7 +109,7 @@ const title= '<div>Lorem ipsum</div>'
 ```
 <div html="{{ title }}"></div>
 ```
-It will be rendered to
+It will be rendered to:
 ```html
 <div>
   <div>Lorem ipsum</div>
@@ -117,7 +117,7 @@ It will be rendered to
 ```
 
 ### Inserting variables containing DOM Element ({{document.createElement('div')}})
-You can insert Dom element and NodeList
+You can insert Dom element and NodeList.
 
 ```javascript
 const el = document.createElement('div');
@@ -132,7 +132,7 @@ el.addEventListener('click', (e) => {
 <!--template-->
 <div>{{ el }}</div>
 ```
-It will be rendered to
+It will be rendered to:
 
 ```html
 <div>
@@ -155,7 +155,7 @@ Sometimes you need to use if or for attributes, but you don't want to display th
    </template>
 </div>
 ```
-In case title is false, it will be rendered to
+In case title is false, it will be rendered to:
 
 ```html
 <div>
@@ -251,11 +251,56 @@ Example:
      @click="stop({ event: $event })"></div>
 ```
 
-### CustomButtons
-Template for displaying custom buttons
+### Progressbar
+Template for displaying the progressbar of the tour.
 
 In addition to the default data, the following variables are available in the template:
-* buttons - array of buttons
+* showProgressbar - boolean based on whether or not to show navigation
+* progressMin - the minimum value of the progress bar 
+* progressMax - the maximum value of the progress bar
+* progress - the current value of the progress bar
+
+Example: 
+```html
+<div if="showProgressbar"
+     class="gc-progressbar"
+     role="progressbar"
+     aria-valuemin="{{ progressMin }}"
+     aria-valuemax="{{ progressMax }}"
+     aria-valuenow="{{ progress }}"
+     style="width:{{ progress }}%;"></div>
+```
+
+### Title
+Step title display template.
+
+In addition to the default data, the following variables are available in the template:
+* title - current step title
+
+```html
+<div if="title"
+     html="{{ title }}"
+     class="gc-title">
+</div>
+```
+
+### Description
+Step description display template.
+
+In addition to the default data, the following variables are available in the template:
+* description - current step description
+
+```html
+<div if="description"
+     html="{{ description }}"
+     class="gc-description"></div>
+```
+
+### CustomButtons
+Template for displaying custom buttons.
+
+In addition to the default data, the following variables are available in the template:
+* showProgressbar- array of buttons
 
 Example:
 ```html
@@ -267,8 +312,36 @@ Example:
 </div>
 ```
 
+### Pagination
+Pagination template.
+
+Example
+```html
+<div if="showPagination && steps.length > 1"
+     class="gc-pagination">
+     <div class="gc-pagination-theme-circles">
+          <template for="(step, index) in steps">
+              <div if="index === currentStepIndex"
+                   class="gc-pagination-item gc-pagination-item-current gc-pagination-active"></div>
+
+              <div elseif="index === previousStepIndex"
+                   class="gc-pagination-item gc-pagination-item-previous"
+                   @click="previous({ event: $event })"></div>
+
+              <div elseif="index === nextStepIndex"
+                   class="gc-pagination-item gc-pagination-item-next"
+                   @click="next({ event: $event })"></div>
+
+              <div else
+                   class="gc-pagination-item"
+                   @click="go(index, true, { event: $event })"></div>
+            </template>
+      </div>
+</div>
+```
+
 ### Previous
-Template to go to the previous step 
+Template to go to the previous step.
 
 In addition to the default data, the following variables are available in the template:
 * showNavigation - boolean based on whether or not to show navigation
@@ -279,3 +352,18 @@ Example:
      class="gc-navigation-prev"
      @click="previous({ event: $event })"></div>
 ```
+
+### Next
+Template to go to the next step.
+
+In addition to the default data, the following variables are available in the template:
+* showNavigation - boolean based on whether or not to show navigation
+
+Example:
+```html
+<div if="nextStep && showNavigation"
+     class="gc-navigation-next"
+     @click="previous({ event: $event })"></div>
+```
+
+### 
