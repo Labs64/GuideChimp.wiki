@@ -167,15 +167,15 @@ In case title is false, it will be rendered to:
 The plugin allows you to modify the following templates:
 
 * [tooltip](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin/_edit#tooltip) - is a container for other templates 
-* preloader - preloader template that occurs when waiting for asynchronous events 
-* close - tour closing element template 
-* progressbar - progressbar template
-* title - step title template
-* description - step  description template
-* customButtons - template for displaying custom buttons 
-* pagination - pagination template
-* previous - previous arrow template
-* next - next arrow template
+* [preloader](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#preloader) - preloader template that occurs when waiting for asynchronous events 
+* [close](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#close) - tour closing element template 
+* [progressbar](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#progressbar) - progressbar template
+* [title](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#title) - step title template
+* [description](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#description) - step  description template
+* [customButtons](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#custombuttons) - template for displaying custom buttons 
+* [pagination](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#pagination) - pagination template
+* [previous](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#previous) - previous arrow template
+* [next](https://github.com/Labs64/GuideChimp/wiki/Templating-plugin#next) - next arrow template
 
 ### Default data
 The following data is passed to each template above except preloader by default:
@@ -365,5 +365,3 @@ Example:
      class="gc-navigation-next"
      @click="previous({ event: $event })"></div>
 ```
-
-### 
