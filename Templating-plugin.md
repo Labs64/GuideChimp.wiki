@@ -334,7 +334,7 @@ Example:
 ### Pagination
 Pagination template.
 
-Example
+Example:
 ```html
 <div if="showPagination && steps.length > 1"
      class="gc-pagination">
