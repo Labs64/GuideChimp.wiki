@@ -7,7 +7,7 @@ See all GuideChimp examples in action at [CodePen](https://codepen.io/collection
 * **JavaScript Events** - https://codepen.io/netlicensing/full/BazaXYo
 * **Single Step / PopUp** - https://codepen.io/netlicensing/full/vYOLGbW
 * **Embedded Video** - https://codepen.io/netlicensing/full/vYOLGbW
-* **Triggers plugin** - https://codepen.io/netlicensing/full/PoPawdv ([source](https://github.com/Labs64/GuideChimp/tree/master/plugins/triggers))
+* **Triggers plugin** - https://codepen.io/netlicensing/full/PoPawdv
 * **Beacons** - https://codepen.io/netlicensing/full/gOPdjwG
 * **Internationalization / i18n** - https://codepen.io/netlicensing/full/VweVPMa
 * **Branching** - https://codepen.io/netlicensing/full/VweEjzm
