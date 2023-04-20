@@ -13,7 +13,7 @@ Please refer to the plugins' installation and configuration Wiki [page](https://
 ### How To Use
 
 Add Licensing plugin configuration before other commercial plugins and configure this by providing a valid `customer number` or `customer email` used to acquire license(s).
-Your customer number can be found on the order confirmation page shown after the successful transaction.
+Your _customer number_ or _customer email_ can be found on the order confirmation page shown after the successful transaction.
 
 Customer number format: `Ixxxxxxxx`
 
